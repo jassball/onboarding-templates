@@ -1,0 +1,138 @@
+# Bankintegrasjon med {{bankName}}
+
+## Type
+
+{{#if (eq typeDisplayMode "list")}}
+{{#if typeItems}}
+{{#each typeItems}}
+
+- {{#if url}}[{{label}}]({{url}}){{else}}{{label}}{{/if}}
+  {{/each}}
+  {{else}}
+  {{#if serviceTypes.supportsInpayments}}- Innbetalinger{{/if}}
+  {{#if serviceTypes.supportsPayments}}- Utbetalinger{{/if}}
+  {{#if serviceTypes.supportsAccountApprovedPayments}}- Regnskapsgodkjente betalinger {{/if}}
+  {{#if serviceTypes.supportsBankReconciliation}}- Bankavstemming{{/if}}
+  {{/if}}
+  {{else}}
+  {{#if typeItems}}
+  {{#each typeItems}}{{#if url}}[{{label}}]({{url}}){{else}}{{label}}{{/if}}{{#unless @last}}, {{/unless}}{{/each}}
+  {{else}}
+  {{#if serviceTypes.supportsInpayments}}Innbetalinger{{/if}}{{#if serviceTypes.supportsPayments}}{{#if serviceTypes.supportsInpayments}}, {{/if}}Utbetalinger{{/if}}{{#if serviceTypes.supportsBoth}}, Innbetalinger og utbetalinger{{/if}}{{#if serviceTypes.supportsBankReconciliation}}, Bankavstemming{{/if}}
+  {{/if}}
+  {{/if}}
+  {{#if typeInfoUrl}}
+
+For mer informasjon: [{{typeInfoLinkText}}]({{typeInfoUrl}})
+{{/if}}
+
+## Aktivering
+
+{{#if (eq activationMethod "direct_link")}}
+Innmelding av bankintegrasjon med {{bankName}} skjer ved å klikke på lenken nedenfor:
+
+[{{activationLinkText}}]({{activationUrl}})
+{{/if}}
+
+{{#if (eq activationMethod "form")}}
+{{#if hasAttachedForm}}
+Innmelding av bankintegrasjon med {{bankName}} skjer ved å fylle ut det vedlagte skjemaet{{#if formAttachmentName}} ({{formAttachmentName}}){{/if}}.
+
+{{#if submissionEmail}}
+Send det utfylte og signerte skjemaet til [{{submissionEmail}}](mailto:{{submissionEmail}})
+{{/if}}
+{{#if submissionInstructions}}
+{{submissionInstructions}}
+{{/if}}
+{{else if conditionalPaths}}
+Innmelding av bankintegrasjon med {{bankName}} skjer ved å fylle inn riktig skjema:
+
+{{conditionalPathsTable conditionalPaths}}
+{{else}}
+Innmelding av bankintegrasjon med {{bankName}} skjer ved å fylle ut skjemaet: [{{activationLinkText}}]({{activationUrl}})
+{{/if}}
+{{/if}}
+
+{{#if (eq activationMethod "contact_advisor")}}
+Innmelding av bankintegrasjon med {{bankName}} skjer ved å kontakte kundeansvarlig hos {{bankName}} og be om tilkobling til regnskapssystemet via Aritma.
+
+{{#if activationUrl}}
+For mer informasjon: [{{activationUrl}}]({{activationUrl}})
+{{/if}}
+{{/if}}
+
+{{#if (eq activationMethod "bankconnect")}}
+Innmelding av bankintegrasjon med {{bankName}} skjer ved å kontakte kundeansvarlig hos {{bankName}} og be om aktiveringskode for BankConnect/Aritma.
+
+{{#if orderItems}}
+Du bør bestille:
+{{#each orderItems}}
+
+- {{this}}
+  {{/each}}
+  {{else}}
+  Du bør bestille:
+- Betalinger (Pain.001)
+- Avstemminger (Camt.54 debit)
+- Innbetalinger (Camt.054 credit)
+- Avstemmingsfiler (Camt.53)
+  {{/if}}
+
+{{#if supportEmail}}
+Ved tekniske spørsmål kan banken kontakte oss på [{{supportEmail}}](mailto:{{supportEmail}})
+{{/if}}
+
+{{#if bankconnectInfoUrl}}
+For mer informasjon: [{{bankconnectInfoLinkText}}]({{bankconnectInfoUrl}})
+{{/if}}
+
+{{#if requiredInfo}}
+For å sette opp avtalen trenger vi følgende informasjon:
+
+{{#each requiredInfo}}
+
+- {{this}}
+  {{/each}}
+
+Du finner denne informasjonen i BankConnect-avtalen. Aktiveringskoden sendes via SMS eller brev.
+{{/if}}
+{{/if}}
+
+{{#if (eq activationMethod "online_banking")}}
+Innmelding av bankintegrasjon med {{bankName}} skjer i nettbank.
+
+{{#if activationUrl}}
+Skjemaet bestilles via menyvalget "{{activationLinkText}}" og "{{activationUrl}}"
+{{/if}}
+{{/if}}
+
+{{#if attachments}}
+
+## Vedlegg
+
+{{#each attachments}}
+{{#if url}}
+
+- [{{name}}]({{url}}){{#if description}} - {{description}}{{/if}}
+  {{else if dataUri}}
+- {{name}}{{#if description}} - {{description}}{{/if}}
+  ![{{name}}]({{dataUri}})
+  {{/if}}
+  {{/each}}
+  {{/if}}
+
+{{#if additionalNotes}}
+{{#each additionalNotes}}
+{{this}}
+{{/each}}
+{{/if}}
+
+{{#if footerLinks}}
+{{#each footerLinks}}
+[{{linkText}}]({{url}})
+{{/each}}
+{{/if}}
+
+
+
+

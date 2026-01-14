@@ -1,0 +1,82 @@
+
+VALIDATION REPORT SUMMARY
+Generated: 2025-12-12T11:49:28.773Z
+
+SUMMARY STATISTICS
+==================
+Total banks analyzed: 139
+Templates that fit: 78 (56.1%)
+Templates that don't fit: 61 (43.9%)
+
+ACTIVATION METHOD DISTRIBUTION
+===============================
+contact_advisor: 63 (45.3%)
+bankconnect: 31 (22.3%)
+form: 20 (14.4%)
+online_banking: 13 (9.4%)
+direct_link: 11 (7.9%)
+unknown: 1 (0.7%)
+
+TOP MISSING FEATURES
+====================
+[1x] Ability to render multiple service-type lines simultaneously (not conditionally) as in the source template
+
+[1x] Support for per-service-type links or repeated link blocks under the Type section (the master template only renders a single combined Type line)
+
+[1x] A structured place for the extra repeated link line at the end (would require abusing additionalNotes)
+
+[1x] Ability to render multiple alternative service types as an explicit list of options (the bank template lists Innbetalinger, Utbetalinger, and Innbetalinger og utbetalinger simultaneously without selecting one)
+
+[1x] Type section cannot render multiple separate service lines each with its own hyperlink (e.g., Innbetalinger [link], Utbetalinger [link], Innbetalinger og utbetalinger [link])
+
+[1x] No support for repeating the same activation link as standalone lines or appended to arbitrary sentences (template only renders the activation link once in the Activation section)
+
+[1x] Source appears to include a 'Type: [Direkte Bankintegrasjon](...)' pattern with a hyperlink; master template Type output is plain text labels, not linkable
+
+[1x] Exact reproduction of the source template’s multi-line/checkbox-like Type list (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger) rather than a single resolved Type output
+
+[1x] Type section in bank template contains multiple per-service lines with mailto/links; master template Type section only supports boolean-driven labels and cannot render these linked/repeated lines
+
+[1x] No dedicated structured field for an informational URL/text within the `bankconnect` activation method block (only possible as unstructured `additionalNotes` appended after activation)
+
+[1x] Ability to render multiple mutually exclusive 'Type' options simultaneously (as shown in the source template) rather than computing a single combined type output from flags
+
+[1x] Support for non-URL attachments (e.g., attached PDF) referenced in the instructions
+
+[1x] Ability to reference attachment metadata (file name/id) instead of an activationUrl
+
+[1x] Optional language/locale note associated with the attachment/instructions (e.g., 'in Swedish')
+
+[1x] Ability to render service type entries (e.g., Innbetalinger/Utbetalinger) each with an associated URL (linked type list)
+
+TOP SUGGESTIONS
+===============
+[1x] Extend the master template to support a 'typeDisplayMode' such as 'single_line' (current) vs 'list', where 'list' iterates over enabled service types and prints one line per type (optionally with a link).
+
+[1x] Add an optional 'typeLinks' or 'typeItems' array (e.g., [{"label":"Innbetalinger","url":...,"linkText":...}, ...]) to represent templates that attach the same/different link to each service type line.
+
+[1x] If keeping the current schema, allow a dedicated 'footerLinks' or 'extraLinks' array instead of relying on additionalNotes for repeated standalone link lines.
+
+[1x] Clarify the intended semantics of the bank CSV 'Type' content: if it should be a single selected type, map it to `serviceTypes` flags; if it should be displayed as a list of choices, extend the master template with an optional `typeOptions` array and render it with `#each`.
+
+[1x] Consider allowing a customizable 'You should order' list for `bankconnect` in case some banks differ from the default products/files (even though this template matches the default).
+
+[1x] Consider allowing the “Type” section to optionally include a bank-provided informational URL (separate from activationUrl) if you want to preserve the explicit link shown next to Type in the source template, rather than only deriving Type from serviceTypes.
+
+[1x] Normalize/clean the bank CSV extraction so service types become booleans (supportsInpayments/supportsPayments/supportsBoth) and keep a single activationUrl + activationLinkText; then it will fit as direct_link plus additionalNotes
+
+[1x] If you must preserve the original structure, extend the master template with an optional 'serviceTypeLinks' array to render per-service linked lines (e.g., [{"label":"Innbetalinger","url":...}, ...])
+
+[1x] Allow the Type section to optionally render as a link (e.g., typeLinkText/typeUrl) when banks provide a canonical 'Direkte Bankintegrasjon' link for the type label
+
+[1x] If exact formatting is important, extend the master template Type section to optionally render a list of supported services (e.g., serviceTypesList array) instead of (or in addition to) the current single-line computed string.
+
+[1x] If the repeated `support@Aritma.com` fragments are not artifacts but required output, add a structured field (e.g., `lineSuffixLink` or `showSupportEmailInlineEverywhere`) or allow per-section templated snippets; otherwise, clean the source extraction so only the intended supportEmail appears once in the bankconnect section.
+
+[1x] If some banks truly need to list multiple service-type variants simultaneously (rather than selecting via booleans), extend the schema to support an explicit `typeText` override or a `serviceTypesTextLines` array.
+
+[1x] If you need to preserve the bank template’s pattern of attaching the same info link next to each Type/service line, add an optional field like "infoLink" and render it in the Type section (or allow per-section link rendering). This is cosmetic; the current master template can still represent the instructions without it.
+
+[1x] Consider normalizing/cleaning the source CSV so the Type section isn’t duplicated as multiple standalone lines (Type, Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger). In the master template this should be represented by serviceTypes booleans rather than repeated text rows.
+
+[1x] Consider allowing an optional "infoLinks" array (title + url) to avoid repeating the same URL in multiple places while still preserving multiple references if desired.

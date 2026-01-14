@@ -1,0 +1,1492 @@
+source,tag,path,text
+d89a69a4-265b-47f6-a737-0450d72481be,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+d89a69a4-265b-47f6-a737-0450d72481be,p,p,Type:
+d89a69a4-265b-47f6-a737-0450d72481be,b,p > b,Type:
+d89a69a4-265b-47f6-a737-0450d72481be,p,p,Innbetalinger
+d89a69a4-265b-47f6-a737-0450d72481be,p,p,Utbetalinger
+d89a69a4-265b-47f6-a737-0450d72481be,p,p,Innbetalinger og utbetalinger
+d89a69a4-265b-47f6-a737-0450d72481be,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+d89a69a4-265b-47f6-a737-0450d72481be,p,p,Innmelding BN Bank
+d89a69a4-265b-47f6-a737-0450d72481be,a,p > a,Innmelding BN Bank
+335c6430-700a-478f-b11d-04fd2ca9ec99,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,Type:
+335c6430-700a-478f-b11d-04fd2ca9ec99,b,p > b,Type:
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,Innbetalinger
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,Utbetalinger
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,Innbetalinger og utbetalinger
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/ZData. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,- Activation code
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,- Bank registration number
+335c6430-700a-478f-b11d-04fd2ca9ec99,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+526ba39a-167b-49b1-85d7-08024faf1ef6,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+526ba39a-167b-49b1-85d7-08024faf1ef6,p,p,Type:
+526ba39a-167b-49b1-85d7-08024faf1ef6,b,p > b,Type:
+526ba39a-167b-49b1-85d7-08024faf1ef6,p,p,Innbetalinger
+526ba39a-167b-49b1-85d7-08024faf1ef6,p,p,Utbetalinger
+526ba39a-167b-49b1-85d7-08024faf1ef6,p,p,Innbetalinger og utbetalinger
+526ba39a-167b-49b1-85d7-08024faf1ef6,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema: https://flekkefjordsparebank.no/bedrift/dagligbank/regnskapsintegrasjon/
+526ba39a-167b-49b1-85d7-08024faf1ef6,a,p > a,https://flekkefjordsparebank.no/bedrift/dagligbank/regnskapsintegrasjon/
+526ba39a-167b-49b1-85d7-08024faf1ef6,p,p,"Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+657cf63b-34a0-4389-882b-08ce375fad27,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+657cf63b-34a0-4389-882b-08ce375fad27,p,p,Type:
+657cf63b-34a0-4389-882b-08ce375fad27,b,p > b,Type:
+657cf63b-34a0-4389-882b-08ce375fad27,p,p,Innbetalinger
+657cf63b-34a0-4389-882b-08ce375fad27,p,p,Utbetalinger
+657cf63b-34a0-4389-882b-08ce375fad27,p,p,Innbetalinger og utbetalinger
+657cf63b-34a0-4389-882b-08ce375fad27,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+657cf63b-34a0-4389-882b-08ce375fad27,p,p,Direkte Bankintegrasjon
+657cf63b-34a0-4389-882b-08ce375fad27,a,p > a,Direkte Bankintegrasjon
+657cf63b-34a0-4389-882b-08ce375fad27,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,p,p,Type:
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,b,p > b,Type:
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,p,p,Innbetalinger
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,p,p,Utbetalinger
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,p,p,Innbetalinger og utbetalinger
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,p,p,For mer informasjon benytt følgende lenke:
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,p,p,https://www.soknedal-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+ddfdef76-bebd-40f4-b7ed-0a46fa3ad58b,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+9ca96d54-05e7-44a4-8917-0ce8736796b3,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,Type:
+9ca96d54-05e7-44a4-8917-0ce8736796b3,b,p > b,Type:
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,Innbetalinger
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,Utbetalinger
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,Innbetalinger og utbetalinger
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+9ca96d54-05e7-44a4-8917-0ce8736796b3,a,p > a,support@Aritma.com
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,- Activation code
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,- Bank registration number
+9ca96d54-05e7-44a4-8917-0ce8736796b3,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,p,p,Type:
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,b,p > b,Type:
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,p,p,Innbetalinger
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,p,p,Utbetalinger
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,p,p,Innbetalinger og utbetalinger
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til ERP-løsning mot Aritma."
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,p,p,For mer informasjon benytt følgende link:
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,p,p,Informasjon Bankintegrasjon
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,a,p > a,Informasjon Bankintegrasjon
+83e2f255-f4b7-4a2e-99f8-0dedfe042d29,p,p,Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,p,p,Type:
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,b,p > b,Type:
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,p,p,Innbetalinger
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,p,p,Utbetalinger
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,p,p,Innbetalinger og utbetalinger
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til ERP-løsning mot Aritma."
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,p,p,https://bank2.no/bedriftskunde/direkte-bankintegrasjon/
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,a,p > a,https://bank2.no/bedriftskunde/direkte-bankintegrasjon/
+7ad98f0a-7c7a-400b-ad24-0ffa0d745bdc,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+a205e8d0-bd8d-4b00-9963-139da611e185,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,Type:
+a205e8d0-bd8d-4b00-9963-139da611e185,b,p > b,Type:
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,Innbetalinger
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,Utbetalinger
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,Innbetalinger og utbetalinger
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+a205e8d0-bd8d-4b00-9963-139da611e185,a,p > a,support@Aritma.com
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,- Activation code
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,- Bank registration number
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,For mer informasjon benytt følgende link:
+a205e8d0-bd8d-4b00-9963-139da611e185,p,p,hhttps://www.spks.dk/erhverv/selvbetjening/netbank/bank-connect
+bb853662-4153-4b10-99aa-15cd6175bdca,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,Type:
+bb853662-4153-4b10-99aa-15cd6175bdca,b,p > b,Type:
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,Innbetalinger
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,Utbetalinger
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,Innbetalinger og utbetalinger
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+bb853662-4153-4b10-99aa-15cd6175bdca,a,p > a,support@Aritma.com
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,- Activation code
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,- Bank registration number
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,For mer informasjon om bank connect benytt følgende link:
+bb853662-4153-4b10-99aa-15cd6175bdca,p,p,"https://midspar.dk/erhverv/erhvervsprodukter/daglig-drift/bank-connect/#:~:text=Bank%20Connect%20er%20et%20smart,(ERP)%20og%20Middelfart%20Sparekasse."
+bb853662-4153-4b10-99aa-15cd6175bdca,a,p > a,"https://midspar.dk/erhverv/erhvervsprodukter/daglig-drift/bank-connect/#:~:text=Bank%20Connect%20er%20et%20smart,(ERP)%20og%20Middelfart%20Sparekasse."
+225bddb0-fb7c-4777-a259-17ffe498fd07,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+225bddb0-fb7c-4777-a259-17ffe498fd07,p,p,Type:
+225bddb0-fb7c-4777-a259-17ffe498fd07,span,p > span,Type:
+225bddb0-fb7c-4777-a259-17ffe498fd07,p,p,Innbetalinger
+225bddb0-fb7c-4777-a259-17ffe498fd07,p,p,Utbetalinger
+225bddb0-fb7c-4777-a259-17ffe498fd07,p,p,Innbetalinger og utbetalinger
+225bddb0-fb7c-4777-a259-17ffe498fd07,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til @Model.BankName sin integrasjon mot Aritma."
+225bddb0-fb7c-4777-a259-17ffe498fd07,p,p,Dere vil få en tilbakemelding når løsningen er klar til bruk.
+225bddb0-fb7c-4777-a259-17ffe498fd07,p,p,For mer informasjon benytt følgende link:
+225bddb0-fb7c-4777-a259-17ffe498fd07,p,p,https://sebgroup.com/our-offering/cash-management/integration-services
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,p,p,Type:
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,b,p > b,Type:
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,p,p,Innbetalinger
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,p,p,Utbetalinger
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,p,p,Innbetalinger og utbetalinger
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,p,p,For mer informasjon benytt følgende lenke:
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,p,p,https://www.hjelmeland-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+d9fdb51d-6fbf-45db-84c5-197f2d8f5f0a,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,Type:
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,b,p > b,Type:
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,Innbetalinger
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,Utbetalinger
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,Innbetalinger og utbetalinger
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,a,p > a,support@Aritma.com
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,- Activation code
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,- Bank registration number
+284b2712-4d34-4a77-ac7c-1b0f71bcb9d9,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+2e96f53b-f39a-4ffd-a64b-1b2fa660c903,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+2e96f53b-f39a-4ffd-a64b-1b2fa660c903,p,p,Type:
+2e96f53b-f39a-4ffd-a64b-1b2fa660c903,b,p > b,Type:
+2e96f53b-f39a-4ffd-a64b-1b2fa660c903,p,p,Innbetalinger
+2e96f53b-f39a-4ffd-a64b-1b2fa660c903,p,p,Utbetalinger
+2e96f53b-f39a-4ffd-a64b-1b2fa660c903,p,p,Innbetalinger og utbetalinger
+2e96f53b-f39a-4ffd-a64b-1b2fa660c903,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema: https://spareskillingsbanken.no/skjema-for-regnskapsintegrasjon
+2e96f53b-f39a-4ffd-a64b-1b2fa660c903,a,p > a,https://spareskillingsbanken.no/skjema-for-regnskapsintegrasjon
+2e96f53b-f39a-4ffd-a64b-1b2fa660c903,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+c0e4b7ca-014a-4d1b-bda6-1cd2271a4a7f,h3,h3,Activation of Bank Integration with @Model.BankName
+c0e4b7ca-014a-4d1b-bda6-1cd2271a4a7f,strong,h3 > strong,Activation of Bank Integration with @Model.BankName
+c0e4b7ca-014a-4d1b-bda6-1cd2271a4a7f,h3,h3,Integration between @Model.BankName and Aritma is set up by contacting your Cash Management advisor in the bank. Please see the following attachment for more information (in Swedish):
+c0e4b7ca-014a-4d1b-bda6-1cd2271a4a7f,p,h3 > p,Integration between @Model.BankName and Aritma is set up by contacting your Cash Management advisor in the bank. Please see the following attachment for more information (in Swedish):
+c0e4b7ca-014a-4d1b-bda6-1cd2271a4a7f,span,h3 > p > span.notion-enable-hover,Integration between @Model.BankName and Aritma is set up by contacting your Cash Management advisor in the bank. Please see the following attachment for more information (in Swedish):
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,p,p,Type:
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,b,p > b,Type:
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,p,p,Innbetalinger
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,p,p,Utbetalinger
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,p,p,Innbetalinger og utbetalinger
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,p,p,For mer informasjon benytt følgende lenke:
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,p,p,https://www.aurskog-sparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,a,p > a,https://www.aurskog-sparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+46c6b6dc-8474-4f4b-b3d2-21bf46393329,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,p,p,Type:
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,b,p > b,Type:
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,p,p,Innbetalinger
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,p,p,Utbetalinger
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,p,p,Innbetalinger og utbetalinger
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,b,p > b,«Se snarveier»
+cdf19d9a-58ca-42ca-be07-2308d36e5ab6,b,p > b,«Koble til økonomisystem»
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,p,h3 > p,Innmelding - Bankintegrasjon mot @Model.BankName
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,p,p,Type:
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,b,p > b,Type:
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,p,p,Innbetalinger
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,p,p,Utbetalinger
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,p,p,Innbetalinger og utbetalinger
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema: https://vossabanken.no/skjema-for-regnskapsintegrasjon
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,a,p > a,https://vossabanken.no/skjema-for-regnskapsintegrasjon
+3df29e20-a83d-45bc-8c08-2476b5a2ef49,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+ae56c3f1-9556-40bb-b10d-26481839f057,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+ae56c3f1-9556-40bb-b10d-26481839f057,p,p,Type:
+ae56c3f1-9556-40bb-b10d-26481839f057,b,p > b,Type:
+ae56c3f1-9556-40bb-b10d-26481839f057,p,p,Innbetalinger
+ae56c3f1-9556-40bb-b10d-26481839f057,p,p,Utbetalinger
+ae56c3f1-9556-40bb-b10d-26481839f057,p,p,Innbetalinger og utbetalinger
+ae56c3f1-9556-40bb-b10d-26481839f057,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+ae56c3f1-9556-40bb-b10d-26481839f057,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+ae56c3f1-9556-40bb-b10d-26481839f057,b,p > b,«Se snarveier»
+ae56c3f1-9556-40bb-b10d-26481839f057,b,p > b,«Koble til økonomisystem»
+154d243b-b526-4d30-bc0f-282a567de3b4,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+154d243b-b526-4d30-bc0f-282a567de3b4,p,p,Type:
+154d243b-b526-4d30-bc0f-282a567de3b4,b,p > b,Type:
+154d243b-b526-4d30-bc0f-282a567de3b4,p,p,Innbetalinger
+154d243b-b526-4d30-bc0f-282a567de3b4,p,p,Utbetalinger
+154d243b-b526-4d30-bc0f-282a567de3b4,p,p,Innbetalinger og utbetalinger
+154d243b-b526-4d30-bc0f-282a567de3b4,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+154d243b-b526-4d30-bc0f-282a567de3b4,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+cf439a83-b674-47ab-a179-2a53db97e3f9,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+cf439a83-b674-47ab-a179-2a53db97e3f9,p,p,Type:
+cf439a83-b674-47ab-a179-2a53db97e3f9,b,p > b,Type:
+cf439a83-b674-47ab-a179-2a53db97e3f9,p,p,Innbetalinger
+cf439a83-b674-47ab-a179-2a53db97e3f9,p,p,Utbetalinger
+cf439a83-b674-47ab-a179-2a53db97e3f9,p,p,Bankavstemming
+cf439a83-b674-47ab-a179-2a53db97e3f9,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+cf439a83-b674-47ab-a179-2a53db97e3f9,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,p,p,Type:
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,span,p > span,Type:
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,p,p,Innbetalinger
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,p,p,Utbetalinger
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,p,p,Innbetalinger og utbetalinger
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut vedlagt skjema. Skjemaet sendes til post@paretobank.no
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,a,p > a,post@paretobank.no
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,p,p,"Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,p,p,For mer informasjon benytt følgende link:
+b83fe7c3-fdc8-4949-9fc0-2a652af694a3,p,p,https://paretobank.no/innskudd/bedriftsinnskudd#5144:~:text=Bank%20og%20regnskap%20i%20%C3%A9n%20og%20samme%20tjeneste.
+9f57b153-e67a-4066-a5c1-2cac87c1b924,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+9f57b153-e67a-4066-a5c1-2cac87c1b924,p,p,Type:
+9f57b153-e67a-4066-a5c1-2cac87c1b924,b,p > b,Type:
+9f57b153-e67a-4066-a5c1-2cac87c1b924,p,p,Innbetalinger
+9f57b153-e67a-4066-a5c1-2cac87c1b924,p,p,Utbetalinger
+9f57b153-e67a-4066-a5c1-2cac87c1b924,p,p,Innbetalinger og utbetalinger
+9f57b153-e67a-4066-a5c1-2cac87c1b924,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+9f57b153-e67a-4066-a5c1-2cac87c1b924,p,p,For mer informasjon benytt følgende link:
+9f57b153-e67a-4066-a5c1-2cac87c1b924,p,p,https://www.sn.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+9f57b153-e67a-4066-a5c1-2cac87c1b924,a,p > a,https://www.sn.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+9f57b153-e67a-4066-a5c1-2cac87c1b924,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,p,p,Type:
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,b,p > b,Type:
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,p,p,Innbetalinger
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,p,p,Utbetalinger
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,p,p,Innbetalinger og utbetalinger
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,p,p,For mer informasjon benytt følgende lenke:
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,p,p,https://www.valdressparebank.no/bedrift/betale/direkte-bankintegrasjon
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,a,p > a,https://www.valdressparebank.no/bedrift/betale/direkte-bankintegrasjon
+1ac522de-a63e-4cc9-98ff-2de3cf3e16fd,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+f1f5457d-0365-4520-b6b5-3649a0a2e254,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,Type:
+f1f5457d-0365-4520-b6b5-3649a0a2e254,b,p > b,Type:
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,Innbetalinger
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,Utbetalinger
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,Innbetalinger og utbetalinger
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/ZData. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+f1f5457d-0365-4520-b6b5-3649a0a2e254,a,p > a,support@Aritma.com
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,- Activation code
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,- Bank registration number
+f1f5457d-0365-4520-b6b5-3649a0a2e254,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+43d0a45c-bcaf-420b-a4b5-370e2b6f3427,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+43d0a45c-bcaf-420b-a4b5-370e2b6f3427,p,p,Type:
+43d0a45c-bcaf-420b-a4b5-370e2b6f3427,b,p > b,Type:
+43d0a45c-bcaf-420b-a4b5-370e2b6f3427,p,p,Innbetalinger og utbetalinger
+43d0a45c-bcaf-420b-a4b5-370e2b6f3427,p,p,Innbetalinger
+43d0a45c-bcaf-420b-a4b5-370e2b6f3427,p,p,Utbetalinger
+43d0a45c-bcaf-420b-a4b5-370e2b6f3427,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+43d0a45c-bcaf-420b-a4b5-370e2b6f3427,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+db77df45-f68b-4e07-b2a7-37395085191a,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,Type:
+db77df45-f68b-4e07-b2a7-37395085191a,b,p > b,Type:
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,Innbetalinger
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,Utbetalinger
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,Innbetalinger og utbetalinger
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+db77df45-f68b-4e07-b2a7-37395085191a,a,p > a,support@Aritma.com
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,- Activation code
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,- Bank registration number
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,For mer informasjo benytt følgende link:
+db77df45-f68b-4e07-b2a7-37395085191a,p,p,https://www.sydbank.dk/erhverv/daglig-drift/online-banking/om-online-banking/bank-connect
+08bd899f-1013-4785-888f-3897ada1ba08,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+08bd899f-1013-4785-888f-3897ada1ba08,p,p,Type:
+08bd899f-1013-4785-888f-3897ada1ba08,b,p > b,Type:
+08bd899f-1013-4785-888f-3897ada1ba08,p,p,Innbetalinger
+08bd899f-1013-4785-888f-3897ada1ba08,p,p,Utbetalinger
+08bd899f-1013-4785-888f-3897ada1ba08,p,p,Innbetalinger og utbetalinger
+08bd899f-1013-4785-888f-3897ada1ba08,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+08bd899f-1013-4785-888f-3897ada1ba08,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+08bd899f-1013-4785-888f-3897ada1ba08,span,p > span,«Se snarveier»
+08bd899f-1013-4785-888f-3897ada1ba08,span,p > span,«Koble til økonomisystem»
+08bd899f-1013-4785-888f-3897ada1ba08,p,p," b,Type:
+9b34d28b-4edf-4dba-b522-393c6d9307cd,p,p,Innbetalinger
+9b34d28b-4edf-4dba-b522-393c6d9307cd,p,p,Utbetalinger
+9b34d28b-4edf-4dba-b522-393c6d9307cd,p,p,Innbetalinger og utbetalinger
+9b34d28b-4edf-4dba-b522-393c6d9307cd,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+9b34d28b-4edf-4dba-b522-393c6d9307cd,a,p > a,support@Aritma.com
+9b34d28b-4edf-4dba-b522-393c6d9307cd,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+9b34d28b-4edf-4dba-b522-393c6d9307cd,p,p,- Activation code
+9b34d28b-4edf-4dba-b522-393c6d9307cd,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+9b34d28b-4edf-4dba-b522-393c6d9307cd,p,p,- Bank registration number
+9b34d28b-4edf-4dba-b522-393c6d9307cd,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+0044bf22-4619-424e-a915-3c6034eb4904,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+0044bf22-4619-424e-a915-3c6034eb4904,p,p,Type:
+0044bf22-4619-424e-a915-3c6034eb4904,b,p > b,Type:
+0044bf22-4619-424e-a915-3c6034eb4904,p,p,Innbetalinger
+0044bf22-4619-424e-a915-3c6034eb4904,p,p,Utbetalinger
+0044bf22-4619-424e-a915-3c6034eb4904,p,p,Innbetalinger og utbetalinger
+0044bf22-4619-424e-a915-3c6034eb4904,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma. https://www.berg-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+0044bf22-4619-424e-a915-3c6034eb4904,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,p,p,Type:
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,b,p > b,Type:
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,p,p,Innbetalinger
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,p,p,Utbetalinger
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,p,p,Innbetalinger og utbetalinger
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,p,p,For mer informasjon benytt følgende lenke:
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,p,p,https://www.tsbank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+0cd36458-b1a3-4dcb-aa87-40ff66342cc0,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+365095d3-c902-4ebe-ac30-42f31c19d4ab,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+365095d3-c902-4ebe-ac30-42f31c19d4ab,p,p,Type:
+365095d3-c902-4ebe-ac30-42f31c19d4ab,b,p > b,Type:
+365095d3-c902-4ebe-ac30-42f31c19d4ab,p,p,Innbetalinger
+365095d3-c902-4ebe-ac30-42f31c19d4ab,p,p,Utbetalinger
+365095d3-c902-4ebe-ac30-42f31c19d4ab,p,p,Innbetalinger og utbetalinger
+365095d3-c902-4ebe-ac30-42f31c19d4ab,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til @Model.BankName sin integrasjon mot Aritma."
+365095d3-c902-4ebe-ac30-42f31c19d4ab,p,p,Dere vil få en tilbakemelding når løsningen er klar til bruk.
+a6316ce3-36a6-4398-8e51-44d598da4050,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+a6316ce3-36a6-4398-8e51-44d598da4050,p,p,Type:
+a6316ce3-36a6-4398-8e51-44d598da4050,b,p > b,Type:
+a6316ce3-36a6-4398-8e51-44d598da4050,p,p,Innbetalinger
+a6316ce3-36a6-4398-8e51-44d598da4050,p,p,Utbetalinger
+a6316ce3-36a6-4398-8e51-44d598da4050,p,p,Innbetalinger og utbetalinger
+a6316ce3-36a6-4398-8e51-44d598da4050,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+a6316ce3-36a6-4398-8e51-44d598da4050,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+a6316ce3-36a6-4398-8e51-44d598da4050,b,p > b,«Se snarveier»
+a6316ce3-36a6-4398-8e51-44d598da4050,b,p > b,«Koble til økonomisystem»
+a6316ce3-36a6-4398-8e51-44d598da4050,p,p," p,Integration between @Model.BankName and Aritma is set up by contacting your Cash Management advisor in the bank.
+4b42900b-ebf9-4ae8-8f23-4ced5185044c,span,h3 > p > span,Integration between @Model.BankName and Aritma is set up by contacting your Cash Management advisor in the bank.
+4b42900b-ebf9-4ae8-8f23-4ced5185044c,p,h3 > p,Please see the following attachment for more information (in Swedish):
+8fb26e74-3ca9-4a27-8135-4f7264806e89,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+8fb26e74-3ca9-4a27-8135-4f7264806e89,p,p,Type:
+8fb26e74-3ca9-4a27-8135-4f7264806e89,b,p > b,Type:
+8fb26e74-3ca9-4a27-8135-4f7264806e89,p,p,Innbetalinger
+8fb26e74-3ca9-4a27-8135-4f7264806e89,p,p,Utbetalinger
+8fb26e74-3ca9-4a27-8135-4f7264806e89,p,p,Innbetalinger og utbetalinger
+8fb26e74-3ca9-4a27-8135-4f7264806e89,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+8fb26e74-3ca9-4a27-8135-4f7264806e89,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+bff51053-d36a-4b82-9335-4ffec87d4e36,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+bff51053-d36a-4b82-9335-4ffec87d4e36,p,p,Type:
+bff51053-d36a-4b82-9335-4ffec87d4e36,b,p > b,Type:
+bff51053-d36a-4b82-9335-4ffec87d4e36,p,p,Innbetalinger
+bff51053-d36a-4b82-9335-4ffec87d4e36,p,p,Utbetalinger
+bff51053-d36a-4b82-9335-4ffec87d4e36,p,p,Innbetalinger og utbetalinger
+bff51053-d36a-4b82-9335-4ffec87d4e36,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+bff51053-d36a-4b82-9335-4ffec87d4e36,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+9ae67a8b-4124-4d43-9484-503f4d359f63,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+9ae67a8b-4124-4d43-9484-503f4d359f63,p,p,Type:
+9ae67a8b-4124-4d43-9484-503f4d359f63,b,p > b,Type:
+9ae67a8b-4124-4d43-9484-503f4d359f63,p,p,Innbetalinger
+9ae67a8b-4124-4d43-9484-503f4d359f63,p,p,Utbetalinger
+9ae67a8b-4124-4d43-9484-503f4d359f63,p,p,Innbetalinger og utbetalinger
+9ae67a8b-4124-4d43-9484-503f4d359f63,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+9ae67a8b-4124-4d43-9484-503f4d359f63,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+9ae67a8b-4124-4d43-9484-503f4d359f63,b,p > b,«Se snarveier»
+9ae67a8b-4124-4d43-9484-503f4d359f63,b,p > b,«Koble til økonomisystem»
+9ae67a8b-4124-4d43-9484-503f4d359f63,p,p," b,Type:
+0803a202-c66c-4903-9bd6-516568d84110,p,p,Innbetalinger
+0803a202-c66c-4903-9bd6-516568d84110,p,p,Utbetalinger
+0803a202-c66c-4903-9bd6-516568d84110,p,p,Bankavstemming
+0803a202-c66c-4903-9bd6-516568d84110,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til ERP-løsning mot Aritma."
+0803a202-c66c-4903-9bd6-516568d84110,p,p,Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+42a3d1f9-9566-43cb-b017-517f4beaabf3,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,Type:
+42a3d1f9-9566-43cb-b017-517f4beaabf3,b,p > b,Type:
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,Innbetalinger
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,Utbetalinger
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,Innbetalinger og utbetalinger
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+42a3d1f9-9566-43cb-b017-517f4beaabf3,a,p > a,support@Aritma.com
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,- Activation code
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,- Bank registration number
+42a3d1f9-9566-43cb-b017-517f4beaabf3,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+baea2e15-4290-4908-99e5-51a1f7dfe61f,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+baea2e15-4290-4908-99e5-51a1f7dfe61f,p,h3 > p,Innmelding - Bankintegrasjon mot @Model.BankName
+baea2e15-4290-4908-99e5-51a1f7dfe61f,p,p,Type:
+baea2e15-4290-4908-99e5-51a1f7dfe61f,b,p > b,Type:
+baea2e15-4290-4908-99e5-51a1f7dfe61f,p,p,Innbetalinger
+baea2e15-4290-4908-99e5-51a1f7dfe61f,p,p,Utbetalinger
+baea2e15-4290-4908-99e5-51a1f7dfe61f,p,p,Innbetalinger og utbetalinger
+baea2e15-4290-4908-99e5-51a1f7dfe61f,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema: https://sgsparebank.no/skjema-for-regnskapsintegrasjon
+baea2e15-4290-4908-99e5-51a1f7dfe61f,a,p > a,https://sgsparebank.no/skjema-for-regnskapsintegrasjon
+baea2e15-4290-4908-99e5-51a1f7dfe61f,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+baea2e15-4290-4908-99e5-51a1f7dfe61f,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema: https://luster-sparebank.no/skjema-for-rekneskapsintegrasjon/
+baea2e15-4290-4908-99e5-51a1f7dfe61f,a,p > a,https://luster-sparebank.no/skjema-for-rekneskapsintegrasjon/
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,p,p,Type:
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,b,p > b,Type:
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,p,p,Innbetalinger
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,p,p,Utbetalinger
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,p,p,Innbetalinger og utbetalinger
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,p,p,https://www.selbusparebank.no/nb/bedrift/bruke/betaling/direkte-bankintegrasjon/bestill-integrasjon-til-ditt-regnskapssystem
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,a,p > a,https://www.selbusparebank.no/nb/bedrift/bruke/betaling/direkte-bankintegrasjon/bestill-integrasjon-til-ditt-regnskapssystem
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,p,p,Husk å bruke Aritma (Tidligere Zdata) som regnskapsprogram
+16e106a6-0e6d-4229-b2a3-57b54d0f857f,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+27c8659e-d493-4f53-986a-5b867c00c699,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,Type:
+27c8659e-d493-4f53-986a-5b867c00c699,b,p > b,Type:
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,Innbetalinger
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,Utbetalinger
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,Innbetalinger og utbetalinger
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+27c8659e-d493-4f53-986a-5b867c00c699,a,p > a,support@Aritma.com
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,- Activation code
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,- Bank registration number
+27c8659e-d493-4f53-986a-5b867c00c699,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+799342b7-3a93-432d-a2de-5c391b048ace,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+799342b7-3a93-432d-a2de-5c391b048ace,p,p,Type:
+799342b7-3a93-432d-a2de-5c391b048ace,b,p > b,Type:
+799342b7-3a93-432d-a2de-5c391b048ace,p,p,Innbetalinger
+799342b7-3a93-432d-a2de-5c391b048ace,p,p,Utbetalinger
+799342b7-3a93-432d-a2de-5c391b048ace,p,p,Innbetalinger og utbetalinger
+799342b7-3a93-432d-a2de-5c391b048ace,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema: https://luster-sparebank.no/skjema-for-rekneskapsintegrasjon/
+799342b7-3a93-432d-a2de-5c391b048ace,a,p > a,https://luster-sparebank.no/skjema-for-rekneskapsintegrasjon/
+799342b7-3a93-432d-a2de-5c391b048ace,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom du ikke har avtale for remittering og OCR ta kontakt med banken.
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,p,p,Type:
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,b,p > b,Type:
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,p,p,Innbetalinger
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,p,p,Utbetalinger
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,p,p,Innbetalinger og utbetalinger
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,p,p,For mer informasjon benytt følgende lenke:
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,p,p,https://www.orland-sparebank.no/nb/bedrift/bruke/betaling/direkte-bankintegrasjon
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,a,p > a,https://www.orland-sparebank.no/nb/bedrift/bruke/betaling/direkte-bankintegrasjon
+8bb0e2f9-2813-4e68-91b0-5f237ff06e65,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,p,p,Type:
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,b,p > b,Type:
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,p,p,Innbetalinger
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,p,p,Utbetalinger
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,p,p,Innbetalinger og utbetalinger
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,h4,h4,Slik bestiller du integrasjon mot Aritma fra SpareBank 1 SR-Bank
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,u,h4 > u,Slik bestiller du integrasjon mot Aritma fra SpareBank 1 SR-Bank
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,p,p,"Merk: For å bestille integrasjonen må du være administrator. Dette er ikke en interaktiv side, men en guide."
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,em,p > em,"Merk: For å bestille integrasjonen må du være administrator. Dette er ikke en interaktiv side, men en guide."
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,strong,p > em > strong,Merk:
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,strong,p > em > strong,ikke
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,p,p,Steg 1: Gå inn på følgende lenke: https://www.sparebank1.no/nb/sr-bank/bedrift/kundeservice/bestill.html
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,strong,p > strong,Steg 1:
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,a,p > a,https://www.sparebank1.no/nb/sr-bank/bedrift/kundeservice/bestill.html
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,p,p,"Herfra vil du se siden under. Klikk på ""Koble til økonomisystem""."
+b6cbee81-6dd6-4e93-9bb3-611c8ba9b49c,p,p," b,Type:
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,Innbetalinger
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,Utbetalinger
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,Innbetalinger og utbetalinger
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+c2d04b63-2944-4d09-9dde-61da7c4f885b,a,p > a,support@Aritma.com
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,- Activation code
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,- Bank registration number
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,For mer informasjon benytt følgende link:
+c2d04b63-2944-4d09-9dde-61da7c4f885b,p,p,"https://www.djurslandsbank.dk/erhverv/selvbetjening/selvbetjening-erhverv#:~:text=V%C3%A6rdipapirhandel-,Bank%20Connect,-Med%20Bank%20Connect"
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,p,p,Type:
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,b,p > b,Type:
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,p,p,Innbetalinger
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,p,p,Utbetalinger
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,p,p,Innbetalinger og utbetalinger
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til @Model.BankName sin integrasjon mot Aritma."
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,p,p,Dere vil få en tilbakemelding når løsningen er klar til bruk.
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,p,p,For mer informasjon benytt følgende link:
+20c6be6c-3c42-4b57-99cb-6353f8e6f255,p,p,https://seb.se/foretag/digitala-tjanster/koppla-ditt-affarssystem-till-oss
+e94615e7-4c34-40a7-b30e-646a38cb8902,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+e94615e7-4c34-40a7-b30e-646a38cb8902,p,p,Type:
+e94615e7-4c34-40a7-b30e-646a38cb8902,b,p > b,Type:
+e94615e7-4c34-40a7-b30e-646a38cb8902,p,p,Innbetalinger
+e94615e7-4c34-40a7-b30e-646a38cb8902,p,p,Utbetalinger
+e94615e7-4c34-40a7-b30e-646a38cb8902,p,p,Innbetalinger og utbetalinger
+e94615e7-4c34-40a7-b30e-646a38cb8902,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut og signere vedlagt skjema.
+e94615e7-4c34-40a7-b30e-646a38cb8902,p,p,Skjemaet sendes til cm@spv.no .
+e94615e7-4c34-40a7-b30e-646a38cb8902,a,p > a,cm@spv.no
+e94615e7-4c34-40a7-b30e-646a38cb8902,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+28dae1e4-ce8d-464f-94ed-65b2efca5636,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,Type:
+28dae1e4-ce8d-464f-94ed-65b2efca5636,b,p > b,Type:
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,Innbetalinger og utbetalinger
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,Innbetalinger
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,Utbetalinger
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,"@{ var url = string.Format(""https://www.dnb.no/bedrift/dagligbank/betaling/tjenestebutikken?erp={0}&kontoinfoval={1}&innbetalingerval={2}&utbetalingerval={3}"", Model.ClientName, Model.BankBalances.ToString().ToLower(), Model.Receivables.ToString().ToLower(), Model.Payments.ToString().ToLower());"
+28dae1e4-ce8d-464f-94ed-65b2efca5636,span,p > span,"@{ var url = string.Format(""https://www.dnb.no/bedrift/dagligbank/betaling/tjenestebutikken?erp={0}&kontoinfoval={1}&innbetalingerval={2}&utbetalingerval={3}"", Model.ClientName, Model.BankBalances.ToString().ToLower(), Model.Receivables.ToString().ToLower(), Model.Payments.ToString().ToLower());"
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,Innmelding bankintegrasjon
+28dae1e4-ce8d-464f-94ed-65b2efca5636,a,p > a,Innmelding bankintegrasjon
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,For mer informasjon kan du benytte følgende link:
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,https://www.dnb.no/bedrift/a-aa/bankintegrasjon
+28dae1e4-ce8d-464f-94ed-65b2efca5636,a,p > a,https://www.dnb.no/bedrift/a-aa/bankintegrasjon
+28dae1e4-ce8d-464f-94ed-65b2efca5636,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene i @Model.BankName
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,p,p,Type:
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,b,p > b,Type:
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,p,p,Innbetalinger
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,p,p,Utbetalinger
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,p,p,Innbetalinger og utbetalinger
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,p,p,For mer informasjon benytt følgende link:
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,p,p,Informasjon Eika Kredittbank
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,a,p > a,Informasjon Eika Kredittbank
+ab331faa-0a6e-4888-b6ba-66463e9e15a6,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+1560719e-b892-4687-b6a4-66e41ae8e1cb,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+1560719e-b892-4687-b6a4-66e41ae8e1cb,p,p,Type:
+1560719e-b892-4687-b6a4-66e41ae8e1cb,b,p > b,Type:
+1560719e-b892-4687-b6a4-66e41ae8e1cb,p,p,Innbetalinger
+1560719e-b892-4687-b6a4-66e41ae8e1cb,p,p,Utbetalinger
+1560719e-b892-4687-b6a4-66e41ae8e1cb,p,p,Innbetalinger og utbetalinger
+1560719e-b892-4687-b6a4-66e41ae8e1cb,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema: https://lillesands-sparebank.no/bedrift/inn-og-utbetalingstjenester/nettbank/skjema-for-regnskapsintegrasjon /
+1560719e-b892-4687-b6a4-66e41ae8e1cb,a,p > a,https://lillesands-sparebank.no/bedrift/inn-og-utbetalingstjenester/nettbank/skjema-for-regnskapsintegrasjon
+1560719e-b892-4687-b6a4-66e41ae8e1cb,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom du ikke har avtale for remittering og OCR ta kontakt med banken.
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,p,p,Type:
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,b,p > b,Type:
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,p,p,Innbetalinger
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,p,p,Utbetalinger
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,p,p,Innbetalinger og utbetalinger
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,p,p,For mer informasjon benytt følgende lenke:
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,p,p,https://www.orskogsparebank.no/bedrift/betale/direkte-bankintegrasjon
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,a,p > a,https://www.orskogsparebank.no/bedrift/betale/direkte-bankintegrasjon
+726eb42b-b991-4b2d-8b4a-678e95a4da7f,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+e906911b-da3e-442e-9235-6c7c3f412158,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,Type:
+e906911b-da3e-442e-9235-6c7c3f412158,b,p > b,Type:
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,Innbetalinger
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,Utbetalinger
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,Innbetalinger og utbetalinger
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+e906911b-da3e-442e-9235-6c7c3f412158,a,p > a,support@Aritma.com
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,- Activation code
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,- Bank registration number
+e906911b-da3e-442e-9235-6c7c3f412158,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,p,p,Type:
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,b,p > b,Type:
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,p,p,Innbetalinger
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,p,p,Utbetalinger
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,p,p,Innbetalinger og utbetalinger
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,p,p,For mer informasjon benytt følgende lenke:
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,p,p,https://www.eh-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,a,p > a,https://www.eh-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+089d5f70-2df9-4d66-b69e-6d7fbe2fea85,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+1edad759-1369-4621-ac16-6fed1e72d996,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,Type:
+1edad759-1369-4621-ac16-6fed1e72d996,b,p > b,Type:
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,Innbetalinger
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,Utbetalinger
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,Innbetalinger og utbetalinger
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.no"
+1edad759-1369-4621-ac16-6fed1e72d996,a,p > a,support@Aritma.no
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,- Activation code
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,- Bank registration number
+1edad759-1369-4621-ac16-6fed1e72d996,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+437a585d-c870-448c-a744-70ed9fbdefb8,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,Type:
+437a585d-c870-448c-a744-70ed9fbdefb8,b,p > b,Type:
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,Innbetalinger
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,Utbetalinger
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,Innbetalinger og utbetalinger
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+437a585d-c870-448c-a744-70ed9fbdefb8,a,p > a,support@Aritma.com
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,- Activation code
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,- Bank registration number
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,For mer informasjon benytt følgende link:
+437a585d-c870-448c-a744-70ed9fbdefb8,p,p,https://www.sparkron.dk/erhvervskunde/selvbetjening/integration-til-oekonomisystemer
+c225fafd-9678-494e-a7f4-71052634fba7,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+c225fafd-9678-494e-a7f4-71052634fba7,p,p,Type:
+c225fafd-9678-494e-a7f4-71052634fba7,b,p > b,Type:
+c225fafd-9678-494e-a7f4-71052634fba7,p,p,Innbetalinger
+c225fafd-9678-494e-a7f4-71052634fba7,p,p,Utbetalinger
+c225fafd-9678-494e-a7f4-71052634fba7,p,p,Innbetalinger og utbetalinger
+c225fafd-9678-494e-a7f4-71052634fba7,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+c225fafd-9678-494e-a7f4-71052634fba7,p,p,For mer informasjon benytt følgende link:
+c225fafd-9678-494e-a7f4-71052634fba7,p,p,https://www.stbank.no/nb/bedrift/bruke/betaling/direkte-bankintegrasjon
+c225fafd-9678-494e-a7f4-71052634fba7,a,p > a,https://www.stbank.no/nb/bedrift/bruke/betaling/direkte-bankintegrasjon
+c225fafd-9678-494e-a7f4-71052634fba7,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+6fa89458-7485-4f34-acd7-72e09537826b,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+6fa89458-7485-4f34-acd7-72e09537826b,p,p,Type:
+6fa89458-7485-4f34-acd7-72e09537826b,b,p > b,Type:
+6fa89458-7485-4f34-acd7-72e09537826b,p,p,Innbetalinger
+6fa89458-7485-4f34-acd7-72e09537826b,p,p,Utbetalinger
+6fa89458-7485-4f34-acd7-72e09537826b,p,p,Innbetalinger og utbetalinger
+6fa89458-7485-4f34-acd7-72e09537826b,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma. https://www.bjugn-sparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+6fa89458-7485-4f34-acd7-72e09537826b,a,p > a,https://www.bjugn-sparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+6fa89458-7485-4f34-acd7-72e09537826b,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+742e5f73-4f32-4a50-8b23-738a1877a345,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+742e5f73-4f32-4a50-8b23-738a1877a345,p,p,Type:
+742e5f73-4f32-4a50-8b23-738a1877a345,b,p > b,Type:
+742e5f73-4f32-4a50-8b23-738a1877a345,p,p,Innbetalinger
+742e5f73-4f32-4a50-8b23-738a1877a345,p,p,Utbetalinger
+742e5f73-4f32-4a50-8b23-738a1877a345,p,p,Innbetalinger og utbetalinger
+742e5f73-4f32-4a50-8b23-738a1877a345,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema: https://flekkefjordsparebank.no/skjema-for-regnskapsintegrasjon/
+742e5f73-4f32-4a50-8b23-738a1877a345,a,p > a,https://flekkefjordsparebank.no/skjema-for-regnskapsintegrasjon/
+742e5f73-4f32-4a50-8b23-738a1877a345,p,p,"Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,p,p,Type:
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,b,p > b,Type:
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,p,p,Innbetalinger
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,p,p,Utbetalinger
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,p,p,Innbetalinger og utbetalinger
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,p,p,Innmelding av bankintegrasjon mot @Model.BankName for kundergjøres ved å benytte følgende link:
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,p,p,https://www.landkredittbank.no/skjema/bestilling-aritma/
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,a,p > a,https://www.landkredittbank.no/skjema/bestilling-aritma/
+4baf0a38-fcbc-4e8e-be41-75ac29c386f3,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon.
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,p,p,Type:
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,b,p > b,Type:
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,p,p,Innbetalinger
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,p,p,Utbetalinger
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,p,p,Innbetalinger og utbetalinger
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,b,p > b,«Se snarveier»
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,b,p > b,«Koble til økonomisystem»
+7ec9a9ee-6cd4-4389-ae17-769e017bb9fc,p,p," b,Type:
+2f944a19-3086-418f-ad7c-784eab352d4d,p,p,Innbetalinger og utbetalinger
+2f944a19-3086-418f-ad7c-784eab352d4d,p,p,Innbetalinger
+2f944a19-3086-418f-ad7c-784eab352d4d,p,p,Utbetalinger
+2f944a19-3086-418f-ad7c-784eab352d4d,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+2f944a19-3086-418f-ad7c-784eab352d4d,p,p,For mer informasjon benytt følgende link:
+2f944a19-3086-418f-ad7c-784eab352d4d,p,p,Informasjon Bankintegrasjon
+2f944a19-3086-418f-ad7c-784eab352d4d,a,p > a,Informasjon Bankintegrasjon
+2f944a19-3086-418f-ad7c-784eab352d4d,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+62fb0ad0-d744-4648-8c64-7b453b982943,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+62fb0ad0-d744-4648-8c64-7b453b982943,p,p,Type:
+62fb0ad0-d744-4648-8c64-7b453b982943,span,p > span,Type:
+62fb0ad0-d744-4648-8c64-7b453b982943,p,p,Innbetalinger
+62fb0ad0-d744-4648-8c64-7b453b982943,p,p,Utbetalinger
+62fb0ad0-d744-4648-8c64-7b453b982943,p,p,Bankavstemming
+62fb0ad0-d744-4648-8c64-7b453b982943,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+62fb0ad0-d744-4648-8c64-7b453b982943,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName Sverige
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,p,p,Type:
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,b,p > b,Type:
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,p,p,Innbetalinger
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,p,p,Utbetalinger
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,p,p,Innbetalinger og utbetalinger
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,p,p,Innmelding mot @Model.BankName Sverige gjøres ved å fylle ut skjemaet her:
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,p,p,Beställ Corporate Access Lite
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,a,p > a.button,Beställ Corporate Access Lite
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,p,p,"Velg Aritma som 'Ekonomisystem', dette vil gi tilgang til standardtjenester. Om andre tjenester er ønsket, kontakt din bankkontakt i Nordea Sverige. Se https://www.nordea.se/foretag/produkter/betala/corporate-access.html for mer informasjon fra banken"
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,a,p > a,https://www.nordea.se/foretag/produkter/betala/corporate-access.html
+cf8bd608-c501-4b3f-adb1-7b78f5c7709c,p,p,"Nordea vil sende en digital avtale for signering, og dere vil få beskjed av bank når avtalen er klar."
+4fe73264-fb1a-4c76-9959-7be758c7091a,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+4fe73264-fb1a-4c76-9959-7be758c7091a,p,p,Type:
+4fe73264-fb1a-4c76-9959-7be758c7091a,b,p > b,Type:
+4fe73264-fb1a-4c76-9959-7be758c7091a,p,p,Innbetalinger
+4fe73264-fb1a-4c76-9959-7be758c7091a,p,p,Utbetalinger
+4fe73264-fb1a-4c76-9959-7be758c7091a,p,p,Innbetalinger og utbetalinger
+4fe73264-fb1a-4c76-9959-7be758c7091a,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+4fe73264-fb1a-4c76-9959-7be758c7091a,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+4fe73264-fb1a-4c76-9959-7be758c7091a,b,p > b,«Se snarveier»
+4fe73264-fb1a-4c76-9959-7be758c7091a,b,p > b,«Koble til økonomisystem»
+4fe73264-fb1a-4c76-9959-7be758c7091a,p,p," b,Type:
+1ac02d9d-1db7-45c5-af29-7cff7297eaa6,p,p,Innbetalinger
+1ac02d9d-1db7-45c5-af29-7cff7297eaa6,p,p,Utbetalinger
+1ac02d9d-1db7-45c5-af29-7cff7297eaa6,p,p,Innbetalinger og utbetalinger
+1ac02d9d-1db7-45c5-af29-7cff7297eaa6,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+1ac02d9d-1db7-45c5-af29-7cff7297eaa6,p,p,Direkte Bankintegrasjon
+1ac02d9d-1db7-45c5-af29-7cff7297eaa6,a,p > a,Direkte Bankintegrasjon
+1ac02d9d-1db7-45c5-af29-7cff7297eaa6,div,div,Husk å bruke Aritma (tidligere Zdata) som regnskapsprogram
+1ac02d9d-1db7-45c5-af29-7cff7297eaa6,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+a5f73855-9011-4e65-8afb-7d87ebd73542,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+a5f73855-9011-4e65-8afb-7d87ebd73542,p,p,Type:
+a5f73855-9011-4e65-8afb-7d87ebd73542,span,p > span,Type:
+a5f73855-9011-4e65-8afb-7d87ebd73542,p,p,Innbetalinger
+a5f73855-9011-4e65-8afb-7d87ebd73542,p,p,Utbetalinger
+a5f73855-9011-4e65-8afb-7d87ebd73542,p,p,Innbetalinger og utbetalinger
+a5f73855-9011-4e65-8afb-7d87ebd73542,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma. https://www.esbank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+a5f73855-9011-4e65-8afb-7d87ebd73542,a,p > a,https://www.esbank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+a5f73855-9011-4e65-8afb-7d87ebd73542,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+541d01bd-6e87-4a5c-829c-7f33b5351b06,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,Type:
+541d01bd-6e87-4a5c-829c-7f33b5351b06,b,p > b,Type:
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,Innbetalinger
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,Utbetalinger
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,Innbetalinger og utbetalinger
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+541d01bd-6e87-4a5c-829c-7f33b5351b06,a,p > a,support@Aritma.com
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,- Activation code
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,- Bank registration number
+541d01bd-6e87-4a5c-829c-7f33b5351b06,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+09b60de2-7436-48e2-9afb-7f39cabb814c,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+09b60de2-7436-48e2-9afb-7f39cabb814c,p,p,Type:
+09b60de2-7436-48e2-9afb-7f39cabb814c,b,p > b,Type:
+09b60de2-7436-48e2-9afb-7f39cabb814c,p,p,Innbetalinger
+09b60de2-7436-48e2-9afb-7f39cabb814c,p,p,Utbetalinger
+09b60de2-7436-48e2-9afb-7f39cabb814c,p,p,Innbetalinger og utbetalinger
+09b60de2-7436-48e2-9afb-7f39cabb814c,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å sende vedlagt skjema til kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+09b60de2-7436-48e2-9afb-7f39cabb814c,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,p,p,Type:
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,b,p > b,Type:
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,p,p,Innbetalinger
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,p,p,Utbetalinger
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,p,p,Innbetalinger og utbetalinger
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,p,p,For mer informasjon benytt følgende link:
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,p,p,https://www.rorosbanken.no/bedrift/betale/direkte-bankintegrasjon
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,a,p > a,https://www.rorosbanken.no/bedrift/betale/direkte-bankintegrasjon
+656fad1e-53e3-4780-b8ef-7feefc0cc5a6,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+08feb0e5-6cee-4d83-8b9a-804af426e839,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+08feb0e5-6cee-4d83-8b9a-804af426e839,p,p,Type:
+08feb0e5-6cee-4d83-8b9a-804af426e839,b,p > b,Type:
+08feb0e5-6cee-4d83-8b9a-804af426e839,p,p,Innbetalinger
+08feb0e5-6cee-4d83-8b9a-804af426e839,p,p,Utbetalinger
+08feb0e5-6cee-4d83-8b9a-804af426e839,p,p,Innbetalinger og utbetalinger
+08feb0e5-6cee-4d83-8b9a-804af426e839,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+08feb0e5-6cee-4d83-8b9a-804af426e839,p,p,Innmelding Sparebanken Sør
+08feb0e5-6cee-4d83-8b9a-804af426e839,a,p > a,Innmelding Sparebanken Sør
+08feb0e5-6cee-4d83-8b9a-804af426e839,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+1abd05c3-a312-495e-931b-8162c9f3f074,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+1abd05c3-a312-495e-931b-8162c9f3f074,p,p,Type:
+1abd05c3-a312-495e-931b-8162c9f3f074,b,p > b,Type:
+1abd05c3-a312-495e-931b-8162c9f3f074,p,p,Innbetalinger
+1abd05c3-a312-495e-931b-8162c9f3f074,p,p,Utbetalinger
+1abd05c3-a312-495e-931b-8162c9f3f074,p,p,Innbetalinger og utbetalinger
+1abd05c3-a312-495e-931b-8162c9f3f074,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+1abd05c3-a312-495e-931b-8162c9f3f074,p,p,For mer informasjon benytt følgende lenke:
+1abd05c3-a312-495e-931b-8162c9f3f074,p,p,https://www.tysnes-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+1abd05c3-a312-495e-931b-8162c9f3f074,a,p > a,https://www.tysnes-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+1abd05c3-a312-495e-931b-8162c9f3f074,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+96f7121f-e2dc-4fc2-aee7-82beb110a137,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,Type:
+96f7121f-e2dc-4fc2-aee7-82beb110a137,b,p > b,Type:
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,Innbetalinger
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,Utbetalinger
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,Innbetalinger og utbetalinger
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+96f7121f-e2dc-4fc2-aee7-82beb110a137,a,p > a,support@Aritma.com
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,- Activation code
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,- Bank registration number
+96f7121f-e2dc-4fc2-aee7-82beb110a137,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+402995dd-cd9e-422e-8936-838bbde4f6fe,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,Type:
+402995dd-cd9e-422e-8936-838bbde4f6fe,b,p > b,Type:
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,Innbetalinger
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,Utbetalinger
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,Innbetalinger og utbetalinger
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@aritma.com"
+402995dd-cd9e-422e-8936-838bbde4f6fe,a,p > a,support@aritma.com
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,- Activation code
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,- Bank registration number
+402995dd-cd9e-422e-8936-838bbde4f6fe,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+269e7bd1-9dad-40df-9de5-892beac5b55d,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+269e7bd1-9dad-40df-9de5-892beac5b55d,p,p,Type:
+269e7bd1-9dad-40df-9de5-892beac5b55d,b,p > b,Type:
+269e7bd1-9dad-40df-9de5-892beac5b55d,p,p,Innbetalinger
+269e7bd1-9dad-40df-9de5-892beac5b55d,p,p,Utbetalinger
+269e7bd1-9dad-40df-9de5-892beac5b55d,p,p,Innbetalinger og utbetalinger
+269e7bd1-9dad-40df-9de5-892beac5b55d,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til ERP-løsning mot Aritma."
+269e7bd1-9dad-40df-9de5-892beac5b55d,p,p,https://www.haltdalensparebank.no/bedrift/betale/direkte-bankintegrasjon
+269e7bd1-9dad-40df-9de5-892beac5b55d,p,p,Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+f606c11f-603f-4edf-9815-8f65dd91d967,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+f606c11f-603f-4edf-9815-8f65dd91d967,p,p,Type:
+f606c11f-603f-4edf-9815-8f65dd91d967,b,p > b,Type:
+f606c11f-603f-4edf-9815-8f65dd91d967,p,p,Innbetalinger
+f606c11f-603f-4edf-9815-8f65dd91d967,p,p,Utbetalinger
+f606c11f-603f-4edf-9815-8f65dd91d967,p,p,Innbetalinger og utbetalinger
+f606c11f-603f-4edf-9815-8f65dd91d967,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+f606c11f-603f-4edf-9815-8f65dd91d967,p,p,https://www.romsdalsbanken.no/bedrift/betale/direkte-bankintegrasjon
+f606c11f-603f-4edf-9815-8f65dd91d967,a,p > a,https://www.romsdalsbanken.no/bedrift/betale/direkte-bankintegrasjon
+f606c11f-603f-4edf-9815-8f65dd91d967,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,p,p,Type:
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,b,p > b,Type:
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,p,p,Innbetalinger
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,p,p,Utbetalinger
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,p,p,Innbetalinger og utbetalinger
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,p,p,nnmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,p,p,Direkte Bankintegrasjon
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,a,p > a,Direkte Bankintegrasjon
+d1db7abb-bee9-49c9-a6cd-90b0b2746f6e,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+2f711b17-25a8-4e8e-9f53-9128d8725235,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+2f711b17-25a8-4e8e-9f53-9128d8725235,p,p,Type:
+2f711b17-25a8-4e8e-9f53-9128d8725235,b,p > b,Type:
+2f711b17-25a8-4e8e-9f53-9128d8725235,p,p,Innbetalinger
+2f711b17-25a8-4e8e-9f53-9128d8725235,p,p,Utbetalinger
+2f711b17-25a8-4e8e-9f53-9128d8725235,p,p,Innbetalinger og utbetalinger
+2f711b17-25a8-4e8e-9f53-9128d8725235,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+2f711b17-25a8-4e8e-9f53-9128d8725235,p,p,For mer informasjon benytt følgende lenke:
+2f711b17-25a8-4e8e-9f53-9128d8725235,p,p,https://www.trondelagsparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+2f711b17-25a8-4e8e-9f53-9128d8725235,a,p > a,https://www.trondelagsparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+2f711b17-25a8-4e8e-9f53-9128d8725235,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+8616b55c-6c7d-44ee-95e0-91550fafab74,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+8616b55c-6c7d-44ee-95e0-91550fafab74,p,p,Type:
+8616b55c-6c7d-44ee-95e0-91550fafab74,span,p > span,Type:
+8616b55c-6c7d-44ee-95e0-91550fafab74,p,p,Innbetalinger
+8616b55c-6c7d-44ee-95e0-91550fafab74,p,p,Utbetalinger
+8616b55c-6c7d-44ee-95e0-91550fafab74,p,p,Innbetalinger og utbetalinger
+8616b55c-6c7d-44ee-95e0-91550fafab74,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til ERP-løsning mot Aritma."
+8616b55c-6c7d-44ee-95e0-91550fafab74,p,p,https://www.bien.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+8616b55c-6c7d-44ee-95e0-91550fafab74,a,p > a,https://www.bien.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+8616b55c-6c7d-44ee-95e0-91550fafab74,p,p,Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,p,p,Type:
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,b,p > b,Type:
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,p,p,Innbetalinger
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,p,p,Utbetalinger
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,p,p,Innbetalinger og utbetalinger
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved følgende link: @{var url = ""https://nettbank.sparebankendin.no/nb/bedrift/bruke/betaling/direkte-bankintegrasjon"";}"
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,p,p,Innmeldingsskjema Sparebanken Din
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,a,p > a,Innmeldingsskjema Sparebanken Din
+87a96cd0-aa28-4c3c-8ad3-944adeb70e99,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,p,p,Type:
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,b,p > b,Type:
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,p,p,Innbetalinger
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,p,p,Utbetalinger
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,p,p,Innbetalinger og utbetalinger
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,p,p,For mer informasjon benytt følgende lenke:
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,p,p,https://www.strommensparebank.no/bedrift/betale/direkte-bankintegrasjon
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,a,p > a,https://www.strommensparebank.no/bedrift/betale/direkte-bankintegrasjon
+1878796e-8cf3-45e0-9b89-9487b7e9b55b,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+8fb3799c-4157-467c-bab9-9758d9a37e5c,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+8fb3799c-4157-467c-bab9-9758d9a37e5c,p,p,Type:
+8fb3799c-4157-467c-bab9-9758d9a37e5c,b,p > b,Type:
+8fb3799c-4157-467c-bab9-9758d9a37e5c,p,p,Innbetalinger
+8fb3799c-4157-467c-bab9-9758d9a37e5c,p,p,Utbetalinger
+8fb3799c-4157-467c-bab9-9758d9a37e5c,p,p,Bankavstemming
+8fb3799c-4157-467c-bab9-9758d9a37e5c,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma. https://www.birkenes-sparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+8fb3799c-4157-467c-bab9-9758d9a37e5c,a,p > a,https://www.birkenes-sparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+8fb3799c-4157-467c-bab9-9758d9a37e5c,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+c8094df9-73ab-4f31-bf7a-97fc142c848d,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+c8094df9-73ab-4f31-bf7a-97fc142c848d,p,p,Type:
+c8094df9-73ab-4f31-bf7a-97fc142c848d,b,p > b,Type:
+c8094df9-73ab-4f31-bf7a-97fc142c848d,p,p,Innbetalinger
+c8094df9-73ab-4f31-bf7a-97fc142c848d,p,p,Utbetalinger
+c8094df9-73ab-4f31-bf7a-97fc142c848d,p,p,Innbetalinger og utbetalinger
+c8094df9-73ab-4f31-bf7a-97fc142c848d,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema. https://danskebank.no/bedrift/skjemaer/bankintegrasjon
+c8094df9-73ab-4f31-bf7a-97fc142c848d,a,p > a,https://danskebank.no/bedrift/skjemaer/bankintegrasjon
+c8094df9-73ab-4f31-bf7a-97fc142c848d,p,p,"Dere vil få en tilbakemelding når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+a06079be-bc82-4d48-92da-99a23e07eaf7,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,Type:
+a06079be-bc82-4d48-92da-99a23e07eaf7,b,p > b,Type:
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,Innbetalinger
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,Utbetalinger
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,Innbetalinger og utbetalinger
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/ZData. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@zdata.no"
+a06079be-bc82-4d48-92da-99a23e07eaf7,a,p > a,support@zdata.no
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,- Activation code
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,- Bank registration number
+a06079be-bc82-4d48-92da-99a23e07eaf7,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,p,p,Type:
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,b,p > b,Type:
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,p,p,Innbetalinger
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,p,p,Utbetalinger
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,p,p,Innbetalinger og utbetalinger
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,b,p > b,«Se snarveier»
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,b,p > b,«Koble til økonomisystem»
+bd68d80b-00fa-46eb-ad1c-9a3f50a4e141,p,p," b,Type:
+e22ae930-9a53-4f5f-8cc0-a1abb89c6b22,p,p,Innbetalinger og utbetalinger
+e22ae930-9a53-4f5f-8cc0-a1abb89c6b22,p,p,Innbetalinger
+e22ae930-9a53-4f5f-8cc0-a1abb89c6b22,p,p,Utbetalinger
+e22ae930-9a53-4f5f-8cc0-a1abb89c6b22,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+e22ae930-9a53-4f5f-8cc0-a1abb89c6b22,p,p,"@{ var url = string.Format(""https://www.dnb.no/bedrift/dagligbank/betaling/tjenestebutikken?erp={0}&kontoinfoval={1}&innbetalingerval={2}&utbetalingerval={3}"", Model.ClientName, Model.BankBalances, Model.Receivables, Model.Payments);"
+e22ae930-9a53-4f5f-8cc0-a1abb89c6b22,p,p,Innmeldingsskjema DNB
+e22ae930-9a53-4f5f-8cc0-a1abb89c6b22,a,p > a,Innmeldingsskjema DNB
+e22ae930-9a53-4f5f-8cc0-a1abb89c6b22,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene i @Model.BankName
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,p,p,Type:
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,b,p > b,Type:
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,p,p,Innbetalinger
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,p,p,Utbetalinger
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,p,p,Innbetalinger og utbetalinger
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,p,p,For mer informasjon benytt følgende lenke:
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,p,p,https://www.gildeskaal-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+c064a29f-3622-4a35-a2dd-a1dcef0fdd67,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+bd97aba4-22c8-4a9b-86fe-a22385124b83,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+bd97aba4-22c8-4a9b-86fe-a22385124b83,p,p,Type:
+bd97aba4-22c8-4a9b-86fe-a22385124b83,b,p > b,Type:
+bd97aba4-22c8-4a9b-86fe-a22385124b83,p,p,Innbetalinger
+bd97aba4-22c8-4a9b-86fe-a22385124b83,p,p,Utbetalinger
+bd97aba4-22c8-4a9b-86fe-a22385124b83,p,p,Innbetalinger og utbetalinger
+bd97aba4-22c8-4a9b-86fe-a22385124b83,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+bd97aba4-22c8-4a9b-86fe-a22385124b83,p,p,Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk.
+a2593639-b106-496e-9ce1-a22b9306c309,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,Type:
+a2593639-b106-496e-9ce1-a22b9306c309,b,p > b,Type:
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,Innbetalinger
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,Utbetalinger
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,Innbetalinger og utbetalinger
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+a2593639-b106-496e-9ce1-a22b9306c309,a,p > a,support@Aritma.com
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,- Activation code
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,- Bank registration number
+a2593639-b106-496e-9ce1-a22b9306c309,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,Type:
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,b,p > b,Type:
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,Innbetalinger
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,Utbetalinger
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,Innbetalinger og utbetalinger
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,a,p > a,support@Aritma.com
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,- Activation code
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,- Bank registration number
+6ebc4363-ce16-4eed-a27a-a46c30c26b12,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+ee308dcc-7fa4-4804-b352-a4811662f0c7,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+ee308dcc-7fa4-4804-b352-a4811662f0c7,p,p,Type:
+ee308dcc-7fa4-4804-b352-a4811662f0c7,b,p > b,Type:
+ee308dcc-7fa4-4804-b352-a4811662f0c7,p,p,Innbetalinger
+ee308dcc-7fa4-4804-b352-a4811662f0c7,p,p,Utbetalinger
+ee308dcc-7fa4-4804-b352-a4811662f0c7,p,p,Innbetalinger og utbetalinger
+ee308dcc-7fa4-4804-b352-a4811662f0c7,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut vedlagt skjema. Skjema kan sendes til nettpost@sognbank.no eller kontaktperson hos banken.
+ee308dcc-7fa4-4804-b352-a4811662f0c7,a,p > a,nettpost@sognbank.no
+a0c4bdbe-d45a-495b-9475-a651abb083dc,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,Type:
+a0c4bdbe-d45a-495b-9475-a651abb083dc,b,p > b,Type:
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,Innbetalinger
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,Utbetalinger
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,Innbetalinger og utbetalinger
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+a0c4bdbe-d45a-495b-9475-a651abb083dc,a,p > a,support@Aritma.com
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,- Activation code
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,- Bank registration number
+a0c4bdbe-d45a-495b-9475-a651abb083dc,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+c11221c1-eea2-47a0-9a91-a7a44b8924be,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+c11221c1-eea2-47a0-9a91-a7a44b8924be,p,p,Type:
+c11221c1-eea2-47a0-9a91-a7a44b8924be,b,p > b,Type:
+c11221c1-eea2-47a0-9a91-a7a44b8924be,p,p,Innbetalinger
+c11221c1-eea2-47a0-9a91-a7a44b8924be,p,p,Utbetalinger
+c11221c1-eea2-47a0-9a91-a7a44b8924be,p,p,Innbetalinger og utbetalinger
+c11221c1-eea2-47a0-9a91-a7a44b8924be,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+c11221c1-eea2-47a0-9a91-a7a44b8924be,p,p,Direkte Bankintegrasjon
+c11221c1-eea2-47a0-9a91-a7a44b8924be,a,p > a,Direkte Bankintegrasjon
+c11221c1-eea2-47a0-9a91-a7a44b8924be,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+86391694-4686-4a81-af8a-aaea12c5be70,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+86391694-4686-4a81-af8a-aaea12c5be70,p,p,Type:
+86391694-4686-4a81-af8a-aaea12c5be70,b,p > b,Type:
+86391694-4686-4a81-af8a-aaea12c5be70,p,p,Innbetalinger
+86391694-4686-4a81-af8a-aaea12c5be70,p,p,Utbetalinger
+86391694-4686-4a81-af8a-aaea12c5be70,p,p,Innbetalinger og utbetalinger
+86391694-4686-4a81-af8a-aaea12c5be70,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til ERP-løsning mot Aritma."
+86391694-4686-4a81-af8a-aaea12c5be70,p,p,https://www.sognbank.no/bedrift/betale/direkte-bankintegrasjon
+86391694-4686-4a81-af8a-aaea12c5be70,a,p > a,https://www.sognbank.no/bedrift/betale/direkte-bankintegrasjon
+86391694-4686-4a81-af8a-aaea12c5be70,p,p,Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+00495339-0352-441f-82ea-ae8232b8e85d,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,Type:
+00495339-0352-441f-82ea-ae8232b8e85d,b,p > b,Type:
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,Innbetalinger
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,Utbetalinger
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,Innbetalinger og utbetalinger
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+00495339-0352-441f-82ea-ae8232b8e85d,a,p > a,support@Aritma.com
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,- Activation code
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,- Bank registration number
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,For mer informasjon benytt følgende link:
+00495339-0352-441f-82ea-ae8232b8e85d,p,p,https://www.sydjysksparekasse.dk/erhverv/vi-tilbyder/selvbetjening/netbank-erhverv#:~:text=Fuld%20integration%20mellem%20netbank%20og%20regnskabsprogram%C2%A0
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,p,p,Type:
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,b,p > b,Type:
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,p,p,Innbetalinger
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,p,p,Utbetalinger
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,p,p,Innbetalinger og utbetalinger
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,p,p,For mer informasjon benytt følgende lenke:
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,p,p,https://www.tinnbank.no/bedrift/betale/direkte-bankintegrasjon
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,a,p > a,https://www.tinnbank.no/bedrift/betale/direkte-bankintegrasjon
+b3bbe6c1-fbc8-41e3-8db3-b2b2f793c759,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,p,p,Type:
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,b,p > b,Type:
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,p,p,Innbetalinger
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,p,p,Utbetalinger
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,p,p,Innbetalinger og utbetalinger
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema:
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,p,p,https://skudeaakra.no/skjema-for-regnskapsintegrasjon
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,a,p > a,https://skudeaakra.no/skjema-for-regnskapsintegrasjon
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,p,p,Husk å bruke Aritma som regnskapsprogram
+3799ded0-fa8b-4f02-9f8f-b54319bdc774,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom du ikke har avtale for remittering og OCR ta kontakt med banken.
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,p,p,Type:
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,b,p > b,Type:
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,p,p,Innbetalinger
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,p,p,Utbetalinger
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,p,p,Innbetalinger og utbetalinger
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,p,p,Innmelding til bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,p,p,For mer informasjon benytt følgende link:
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,p,p,https://www.melhusbanken.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,a,p > a,https://www.melhusbanken.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+afbb2dd0-e4de-4ead-aba9-b6e3b361e861,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom du ikke har avtale for remittering og OCR, ta kontakt med banken."
+ef47fe01-d777-48e5-a814-be866322d8dc,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+ef47fe01-d777-48e5-a814-be866322d8dc,p,p,Type:
+ef47fe01-d777-48e5-a814-be866322d8dc,b,p > b,Type:
+ef47fe01-d777-48e5-a814-be866322d8dc,p,p,Innbetalinger
+ef47fe01-d777-48e5-a814-be866322d8dc,p,p,Utbetalinger
+ef47fe01-d777-48e5-a814-be866322d8dc,p,p,Innbetalinger og utbetalinger
+ef47fe01-d777-48e5-a814-be866322d8dc,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+ef47fe01-d777-48e5-a814-be866322d8dc,p,p,For mer informasjon benytt følgende link:
+ef47fe01-d777-48e5-a814-be866322d8dc,p,p,https://www.oslofjordsparebank.no/bedrift/betale/direkte-bankintegrasjon
+ef47fe01-d777-48e5-a814-be866322d8dc,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,div,div,"Innmelding - Bankintegrasjon mot @Model.BankName Type: @if(Model.Receivables){ if(Model.Payments) { Innbetalinger og utbetalinger } else { Innbetalinger } } else if(Model.Payments){ Utbetalinger } Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link: @{ var url = string.Format(""https://www.dnb.no/bedrift/dagligbank/betaling/tjenestebutikken?erp={0}&kontoinfoval={1}&innbetalingerval={2}&utbetalingerval={3}"", Model.ClientName, Model.BankBalances, Model.Receivables, Model.Payments); Innmeldingsskjema DNB Den som signerer avtalen må ha fullmakt over bankkontoene i @Model.BankName"
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,h3,div > h3,Innmelding - Bankintegrasjon mot @Model.BankName
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,p,div > p,Type:
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,span,div > p > span,Type:
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,p,div > p,Innbetalinger og utbetalinger
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,p,div > p,Innbetalinger
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,p,div > p,Utbetalinger
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,p,div > p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,p,div > p,"@{ var url = string.Format(""https://www.dnb.no/bedrift/dagligbank/betaling/tjenestebutikken?erp={0}&kontoinfoval={1}&innbetalingerval={2}&utbetalingerval={3}"", Model.ClientName, Model.BankBalances, Model.Receivables, Model.Payments);"
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,p,div > p,Innmeldingsskjema DNB
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,a,div > p > a,Innmeldingsskjema DNB
+1e9f80c8-a24f-498b-b644-c068bfa7baf8,p,div > p,Den som signerer avtalen må ha fullmakt over bankkontoene i @Model.BankName
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,p,p,Type:
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,b,p > b,Type:
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,p,p,Innbetalinger
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,p,p,Utbetalinger
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,p,p,Innbetalinger og utbetalinger
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,p,p,For mer informasjon benytt følgende link:
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,p,p,https://www.drangedalsparebank.no/bedrift/bruke/betaling/direkte-bankintegrasjon
+9e1b64e8-b0ad-4d3f-9c21-c0f0acb11690,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,p,p,Type:
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,b,p > b,Type:
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,p,p,Innbetalinger
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,p,p,Utbetalinger
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,p,p,Innbetalinger og utbetalinger
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut vedlagt skjema.
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,p,p,Skjemaet sendes til cm@swedbank.no
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,font,p > font,cm@swedbank.no
+10cf5d0d-4011-4ee2-82bf-c37044d6f66b,p,p,"Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+2ddd01be-3458-4ed6-817d-c370818058ca,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+2ddd01be-3458-4ed6-817d-c370818058ca,p,p,Type:
+2ddd01be-3458-4ed6-817d-c370818058ca,b,p > b,Type:
+2ddd01be-3458-4ed6-817d-c370818058ca,p,p,Innbetalinger
+2ddd01be-3458-4ed6-817d-c370818058ca,p,p,Utbetalinger
+2ddd01be-3458-4ed6-817d-c370818058ca,p,p,Innbetalinger og utbetalinger
+2ddd01be-3458-4ed6-817d-c370818058ca,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til @Model.BankName sin integrasjon mot Aritma."
+2ddd01be-3458-4ed6-817d-c370818058ca,p,p,Dere vil få en tilbakemelding når løsningen er klar til bruk.
+2ddd01be-3458-4ed6-817d-c370818058ca,p,p,For mer informasjon benytt følgende link:
+2ddd01be-3458-4ed6-817d-c370818058ca,p,p,https://sebgroup.com/our-offering/cash-management/integration-services
+529fb12a-641c-488b-ac38-c5f39f212865,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+529fb12a-641c-488b-ac38-c5f39f212865,p,p,Type:
+529fb12a-641c-488b-ac38-c5f39f212865,b,p > b,Type:
+529fb12a-641c-488b-ac38-c5f39f212865,p,p,Innbetalinger
+529fb12a-641c-488b-ac38-c5f39f212865,p,p,Utbetalinger
+529fb12a-641c-488b-ac38-c5f39f212865,p,p,Innbetalinger og utbetalinger
+529fb12a-641c-488b-ac38-c5f39f212865,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+529fb12a-641c-488b-ac38-c5f39f212865,p,p,For mer informasjon benytt følgende link:
+529fb12a-641c-488b-ac38-c5f39f212865,p,p,https://www.tos.no/bedrift/bruke/betaling/direkte-bankintegrasjon
+529fb12a-641c-488b-ac38-c5f39f212865,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+0630110c-b60e-40d4-9162-c632be0867c9,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+0630110c-b60e-40d4-9162-c632be0867c9,p,p,Type:
+0630110c-b60e-40d4-9162-c632be0867c9,b,p > b,Type:
+0630110c-b60e-40d4-9162-c632be0867c9,p,p,Innbetalinger
+0630110c-b60e-40d4-9162-c632be0867c9,p,p,Utbetalinger
+0630110c-b60e-40d4-9162-c632be0867c9,p,p,Innbetalinger og utbetalinger
+0630110c-b60e-40d4-9162-c632be0867c9,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName, og be om å bli knyttet til @Model.BankName sin integrasjon mot Aritma."
+0630110c-b60e-40d4-9162-c632be0867c9,p,p,Dere vil få en tilbakemelding når løsningen er klar til bruk.
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,p,p,Type:
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,b,p > b,Type:
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,p,p,Innbetalinger
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,p,p,Utbetalinger
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,p,p,Innbetalinger og utbetalinger
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,p,p,For mer informasjon benytt følgene link:
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,p,p,https://www.oppdalsbanken.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,a,p > a,https://www.oppdalsbanken.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+c17e14f2-65a9-46fe-9a18-cb200f37d23e,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom du ikke har avtale for remittering og OCR, ta kontakt med banken."
+3af29d96-e06c-43ff-9524-cc40b6769b13,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+3af29d96-e06c-43ff-9524-cc40b6769b13,p,p,Type:
+3af29d96-e06c-43ff-9524-cc40b6769b13,b,p > b,Type:
+3af29d96-e06c-43ff-9524-cc40b6769b13,p,p,Innbetalinger
+3af29d96-e06c-43ff-9524-cc40b6769b13,p,p,Utbetalinger
+3af29d96-e06c-43ff-9524-cc40b6769b13,p,p,Innbetalinger og utbetalinger
+3af29d96-e06c-43ff-9524-cc40b6769b13,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+3af29d96-e06c-43ff-9524-cc40b6769b13,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+3af29d96-e06c-43ff-9524-cc40b6769b13,b,p > b,«Se snarveier»
+3af29d96-e06c-43ff-9524-cc40b6769b13,b,p > b,«Koble til økonomisystem»
+3af29d96-e06c-43ff-9524-cc40b6769b13,p,p," b,Type:
+6ff04c76-9e26-4e5b-b05f-cd7f405d873a,p,p,Innbetalinger og utbetalinger
+6ff04c76-9e26-4e5b-b05f-cd7f405d873a,p,p,Innbetalinger
+6ff04c76-9e26-4e5b-b05f-cd7f405d873a,p,p,Utbetalinger
+6ff04c76-9e26-4e5b-b05f-cd7f405d873a,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+6ff04c76-9e26-4e5b-b05f-cd7f405d873a,p,p,For mer informasjon benytt følgende link:
+6ff04c76-9e26-4e5b-b05f-cd7f405d873a,p,p,https://www.odal-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+6ff04c76-9e26-4e5b-b05f-cd7f405d873a,a,p > a,https://www.odal-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+6ff04c76-9e26-4e5b-b05f-cd7f405d873a,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,Type:
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,b,p > b,Type:
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,Innbetalinger
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,Utbetalinger
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,Innbetalinger og utbetalinger
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,a,p > a,support@Aritma.com
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,- Activation code
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,- Bank registration number
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,For mer informasjon benytt følgende link:
+0e131930-b9ca-49a9-a1e9-ce3b7d542556,p,p,"https://www.andelskassen.dk/erhverv/betalinger/fleksible-loesninger-til-din-virksomhed#:~:text=L%C3%A6s%20mere-,Bank%20Connect,-Optimer%20arbejdsgangen%20mellem"
+61a7ebba-735a-489a-a348-cf7b00777008,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+61a7ebba-735a-489a-a348-cf7b00777008,p,p,Type:
+61a7ebba-735a-489a-a348-cf7b00777008,b,p > b,Type:
+61a7ebba-735a-489a-a348-cf7b00777008,p,p,Innbetalinger
+61a7ebba-735a-489a-a348-cf7b00777008,p,p,Utbetalinger
+61a7ebba-735a-489a-a348-cf7b00777008,p,p,Innbetalinger og utbetalinger
+61a7ebba-735a-489a-a348-cf7b00777008,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+61a7ebba-735a-489a-a348-cf7b00777008,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom du ikke har avtale for remittering og OCR, ta kontakt med banken."
+bc704a61-4512-448f-9e57-d127ff3ff798,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+bc704a61-4512-448f-9e57-d127ff3ff798,p,p,Type:
+bc704a61-4512-448f-9e57-d127ff3ff798,b,p > b,Type:
+bc704a61-4512-448f-9e57-d127ff3ff798,p,p,Innbetalinger
+bc704a61-4512-448f-9e57-d127ff3ff798,p,p,Utbetalinger
+bc704a61-4512-448f-9e57-d127ff3ff798,p,p,Innbetalinger og utbetalinger
+bc704a61-4512-448f-9e57-d127ff3ff798,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+bc704a61-4512-448f-9e57-d127ff3ff798,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom du ikke har avtale for remittering og OCR, ta kontakt med banken."
+81ddbc78-566f-433a-ac22-d1792325597c,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+81ddbc78-566f-433a-ac22-d1792325597c,p,p,Type:
+81ddbc78-566f-433a-ac22-d1792325597c,b,p > b,Type:
+81ddbc78-566f-433a-ac22-d1792325597c,p,p,Innbetalinger
+81ddbc78-566f-433a-ac22-d1792325597c,p,p,Utbetalinger
+81ddbc78-566f-433a-ac22-d1792325597c,p,p,Innbetalinger og utbetalinger
+81ddbc78-566f-433a-ac22-d1792325597c,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+81ddbc78-566f-433a-ac22-d1792325597c,p,p,For mer informasjon benytt følgende link:
+81ddbc78-566f-433a-ac22-d1792325597c,p,p,https://www.orklasparebank.no/bedrift/betale/direkte-bankintegrasjon
+81ddbc78-566f-433a-ac22-d1792325597c,a,p > a,https://www.orklasparebank.no/bedrift/betale/direkte-bankintegrasjon
+81ddbc78-566f-433a-ac22-d1792325597c,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom du ikke har avtale for remittering og OCR, ta kontakt med banken."
+9e157625-999d-42d7-967a-d252032574a7,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+9e157625-999d-42d7-967a-d252032574a7,p,p,Type:
+9e157625-999d-42d7-967a-d252032574a7,b,p > b,Type:
+9e157625-999d-42d7-967a-d252032574a7,p,p,Innbetalinger
+9e157625-999d-42d7-967a-d252032574a7,p,p,Utbetalinger
+9e157625-999d-42d7-967a-d252032574a7,p,p,Innbetalinger og utbetalinger
+9e157625-999d-42d7-967a-d252032574a7,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+9e157625-999d-42d7-967a-d252032574a7,p,p,For mer informasjon benytt følgende lenke:
+9e157625-999d-42d7-967a-d252032574a7,p,p,https://www.hegrasparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+9e157625-999d-42d7-967a-d252032574a7,a,p > a,https://www.hegrasparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+9e157625-999d-42d7-967a-d252032574a7,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+594b8221-d332-4039-9088-d27866cec01b,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+594b8221-d332-4039-9088-d27866cec01b,p,p,Type:
+594b8221-d332-4039-9088-d27866cec01b,b,p > b,Type:
+594b8221-d332-4039-9088-d27866cec01b,p,p,Innbetalinger
+594b8221-d332-4039-9088-d27866cec01b,p,p,Utbetalinger
+594b8221-d332-4039-9088-d27866cec01b,p,p,Innbetalinger og utbetalinger
+594b8221-d332-4039-9088-d27866cec01b,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+594b8221-d332-4039-9088-d27866cec01b,p,p,For mer informasjon benytt følgende lenke:
+594b8221-d332-4039-9088-d27866cec01b,p,p,https://www.rindalsbanken.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+594b8221-d332-4039-9088-d27866cec01b,a,p > a,https://www.rindalsbanken.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+594b8221-d332-4039-9088-d27866cec01b,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,p,p,Type:
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,b,p > b,Type:
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,p,p,Innbetalinger
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,p,p,Utbetalinger
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,p,p,Innbetalinger og utbetalinger
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,p,p,For mer informasjon benytt følgende link:
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,p,p,https://www.valle-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,a,p > a,https://www.valle-sparebank.no/bedrift/betale/direkte-bankintegrasjon
+18b705d3-4644-4bdd-b9a5-d363561f8ff3,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+4341ceeb-dd0a-4965-998c-d44272eeda91,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+4341ceeb-dd0a-4965-998c-d44272eeda91,p,p,Type:
+4341ceeb-dd0a-4965-998c-d44272eeda91,b,p > b,Type:
+4341ceeb-dd0a-4965-998c-d44272eeda91,p,p,Innbetalinger
+4341ceeb-dd0a-4965-998c-d44272eeda91,p,p,Utbetalinger
+4341ceeb-dd0a-4965-998c-d44272eeda91,p,p,Innbetalinger og utbetalinger
+4341ceeb-dd0a-4965-998c-d44272eeda91,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres via følgende link:
+4341ceeb-dd0a-4965-998c-d44272eeda91,p,p,https://www.oest.no/bedrift/nettbedrift/bestill/
+4341ceeb-dd0a-4965-998c-d44272eeda91,a,p > a,https://www.oest.no/bedrift/nettbedrift/bestill/
+4341ceeb-dd0a-4965-998c-d44272eeda91,p,p,For mer informasjon benytt følgende link:
+4341ceeb-dd0a-4965-998c-d44272eeda91,p,p,Informasjon bankintegrasjon
+4341ceeb-dd0a-4965-998c-d44272eeda91,a,p > a,Informasjon bankintegrasjon
+4341ceeb-dd0a-4965-998c-d44272eeda91,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR ta kontakt med banken.
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,Type:
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,b,p > b,Type:
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,Innbetalinger
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,Utbetalinger
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,Innbetalinger og utbetalinger
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,a,p > a,support@Aritma.com
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,- Activation code
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,- Bank registration number
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,For mer informasjon benytt følgende link:
+53e2988d-652a-40c3-acc4-d5ce3d0919a1,p,p,https://www.skjernbank.dk/erhverv/dagligdrift/netbankerhverv/bankconnect
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,Type:
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,b,p > b,Type:
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,Innbetalinger
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,Utbetalinger
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,Innbetalinger og utbetalinger
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å benytte følgende link:
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,Bestill Bank Connect Jyske Bank
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,a,p > a,Bestill Bank Connect Jyske Bank
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,For mer informasjon om bank connect benytt følgende link:
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,Informasjon Bank Connect
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,a,p > a,Informasjon Bank Connect
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,"@Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma (tidligere ZData). Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på s upport@aritma.com"
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,a,p > a,s
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,- Activation code
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,- Bank registration number
+92cfc02d-6043-4b6a-84f8-d6d34cb23926,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+74437b8b-e536-4384-a209-d8f2528c5110,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+74437b8b-e536-4384-a209-d8f2528c5110,p,p,Type:
+74437b8b-e536-4384-a209-d8f2528c5110,b,p > b,Type:
+74437b8b-e536-4384-a209-d8f2528c5110,p,p,Innbetalinger
+74437b8b-e536-4384-a209-d8f2528c5110,p,p,Utbetalinger
+74437b8b-e536-4384-a209-d8f2528c5110,p,p,Innbetalinger og utbetalinger
+74437b8b-e536-4384-a209-d8f2528c5110,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+74437b8b-e536-4384-a209-d8f2528c5110,p,p,"Dere vil få en tilbakemelding fra Artima når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,p,p,Type:
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,b,p > b,Type:
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,p,p,Innbetalinger
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,p,p,Utbetalinger
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,p,p,Innbetalinger og utbetalinger
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,p,p,Innmelding mot @Model.BankName gjøres ved å fylle ut følgende skjema https://www.nordea.no/bedrift/vare-produkter/betalinger/corporate-access-lite-kontaktskjema.html
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,a,p > a,https://www.nordea.no/bedrift/vare-produkter/betalinger/corporate-access-lite-kontaktskjema.html
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,p,p,Huk av for Aritma som tilbyder. Velg ønskede tjenester etter deres behov. Aritma vil informere når filoverføringsavtalen er klar til bruk.
+a0b42bf7-da81-4db2-81ab-d92d922e5a0c,p,p," b,Type:
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,p,p,Innbetalinger
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,p,p,Utbetalinger
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,p,p,Innbetalinger og utbetalinger
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.no"
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,a,p > a,support@Aritma.no
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,p,p,- Activation code
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,p,p,- Bank registration number
+93768cd7-02f6-4da6-bc3a-d974ba2dc68b,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+63783574-4b92-443c-921f-dc1281ea2266,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+63783574-4b92-443c-921f-dc1281ea2266,p,p,Type:
+63783574-4b92-443c-921f-dc1281ea2266,b,p > b,Type:
+63783574-4b92-443c-921f-dc1281ea2266,p,p,Innbetalinger
+63783574-4b92-443c-921f-dc1281ea2266,p,p,Utbetalinger
+63783574-4b92-443c-921f-dc1281ea2266,p,p,Innbetalinger og utbetalinger
+63783574-4b92-443c-921f-dc1281ea2266,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+63783574-4b92-443c-921f-dc1281ea2266,p,p,For mer informasjon benytt følgende lenke:
+63783574-4b92-443c-921f-dc1281ea2266,p,p,https://etnedalsparebank.no/bedrift/betale/direkte-bankintegrasjon
+63783574-4b92-443c-921f-dc1281ea2266,a,p > a,https://etnedalsparebank.no/bedrift/betale/direkte-bankintegrasjon
+63783574-4b92-443c-921f-dc1281ea2266,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,p,p,Type:
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,b,p > b,Type:
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,p,p,Innbetalinger
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,p,p,Utbetalinger
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,p,p,Innbetalinger og utbetalinger
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut vedlagt skjema på følgende link:
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,p,p,Bankintegrasjon
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,a,p > a,Bankintegrasjon
+5abd3967-5ecb-4c18-99fc-dc48dddfa068,p,p,"Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,p,p,Type:
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,b,p > b,Type:
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,p,p,Innbetalinger
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,p,p,Utbetalinger
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,p,p,Innbetalinger og utbetalinger
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,p,p,https://www.skagerraksparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,a,p > a,https://www.skagerraksparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+6bed842b-8d56-4fbd-a4a1-dd3347a099b1,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom du ikke har avtale for remittering og OCR, ta kontakt med banken."
+225693e6-e46c-4246-87cb-e3bb34120b14,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+225693e6-e46c-4246-87cb-e3bb34120b14,p,p,Type:
+225693e6-e46c-4246-87cb-e3bb34120b14,b,p > b,Type:
+225693e6-e46c-4246-87cb-e3bb34120b14,p,p,Innbetalinger
+225693e6-e46c-4246-87cb-e3bb34120b14,p,p,Utbetalinger
+225693e6-e46c-4246-87cb-e3bb34120b14,p,p,Innbetalinger og utbetalinger
+225693e6-e46c-4246-87cb-e3bb34120b14,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+225693e6-e46c-4246-87cb-e3bb34120b14,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+225693e6-e46c-4246-87cb-e3bb34120b14,b,p > b,«Se snarveier»
+225693e6-e46c-4246-87cb-e3bb34120b14,b,p > b,«Koble til økonomisystem»
+225693e6-e46c-4246-87cb-e3bb34120b14,p,p," b,Type:
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,Innbetalinger
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,Utbetalinger
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,Innbetalinger og utbetalinger
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,a,p > a,support@Aritma.com
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,- Activation code
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,- Bank registration number
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,For mer informasjon benytt følgende link:
+fa236730-4c2b-4f6f-b2ed-e6751ac66f38,p,p,"https://www.vestjyskbank.dk/erhverv/produkter/daglig-drift/netbank/#:~:text=Se%20forsikringsbetingelser%20her-,Erhverv%20Connect,-Med%20Erhverv%20Connect"
+251342e0-040f-403b-b8b2-e80aef56b001,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+251342e0-040f-403b-b8b2-e80aef56b001,p,p,Type:
+251342e0-040f-403b-b8b2-e80aef56b001,b,p > b,Type:
+251342e0-040f-403b-b8b2-e80aef56b001,p,p,Innbetalinger
+251342e0-040f-403b-b8b2-e80aef56b001,p,p,Utbetalinger
+251342e0-040f-403b-b8b2-e80aef56b001,p,p,Innbetalinger og utbetalinger
+251342e0-040f-403b-b8b2-e80aef56b001,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+251342e0-040f-403b-b8b2-e80aef56b001,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,p,p,Type:
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,span,p > span,Type:
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,p,p,Innbetalinger
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,p,p,Utbetalinger
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,p,p,Innbetalinger og utbetalinger
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut og signere vedlagt skjema, og sende internt via kundens nettbank, eller til e-post cultura@cultura.no ."
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,span,p > span,"sende internt via kundens nettbank, eller til e-post"
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,a,p > a,cultura@cultura.no
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,p,p,https://www.cultura.no/kontaktinformasjon
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,a,p > a,https://www.cultura.no/kontaktinformasjon
+aa8b210f-621c-40f2-872d-e9bd5f7474e8,p,p,"Den som signerer avtalen må ha fullmakt over over bankkontoene i @Model.BankName. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+9d925663-833a-453b-93c1-eb9bb97c9e5b,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,Type:
+9d925663-833a-453b-93c1-eb9bb97c9e5b,b,p > b,Type:
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,Innbetalinger
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,Utbetalinger
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,Innbetalinger og utbetalinger
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+9d925663-833a-453b-93c1-eb9bb97c9e5b,a,p > a,support@Aritma.com
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,- Activation code
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,- Bank registration number
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,For mer informasjon benytt følgende link:
+9d925663-833a-453b-93c1-eb9bb97c9e5b,p,p,https://www.sparnord.dk/erhverv/produkter/likviditet-og-betalinger/bankconnect-integration-mellem-systemer
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,Innbetalinger
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,Utbetalinger
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,Innbetalinger og utbetalinger
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å sende epost til: cmsupport.no@handelsbanken.no
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,Inkluder informasjon om følgende:
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,- Organisasjonsnummer og selskapsnavn
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,- ERP / Regnskapssystem
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,"- Hvilke filtyper dere ønsker: Betalinger, Innbetalinger, Avstemmingsfiler"
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,For mer informasjon benytt følgende link:
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,Bankintegrasjon
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,a,p > a,Bankintegrasjon
+5a757bc0-e96e-4d3c-ab47-ec14f5b6573c,p,p,Den som bestiller må ha fullmakt over over bankkontoene i @Model.BankName.
+8dd68731-0d30-4a4a-b332-ef30895ea304,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+8dd68731-0d30-4a4a-b332-ef30895ea304,p,p,Type:
+8dd68731-0d30-4a4a-b332-ef30895ea304,b,p > b,Type:
+8dd68731-0d30-4a4a-b332-ef30895ea304,p,p,Innbetalinger
+8dd68731-0d30-4a4a-b332-ef30895ea304,p,p,Utbetalinger
+8dd68731-0d30-4a4a-b332-ef30895ea304,p,p,Innbetalinger og utbetalinger
+8dd68731-0d30-4a4a-b332-ef30895ea304,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot ZData.
+8dd68731-0d30-4a4a-b332-ef30895ea304,p,p,"Dere vil få en tilbakemelding fra ZData når løsningen er klar til bruk. Dersom du ikke har avtale for remittering og OCR, ta kontakt med banken."
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,p,p,Type:
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,b,p > b,Type:
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,p,p,Innbetalinger
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,p,p,Utbetalinger
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,p,p,Innbetalinger og utbetalinger
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,p,p,For mer informasjon benytt følgende link:
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,p,p,https://www.rogalandsparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,a,p > a,https://www.rogalandsparebank.no/bedrift/daglig-drift/nettbank-og-mobilbank/direkte-bankintegrasjon
+8d67f2d5-7f5f-45f8-8a44-ef79b4365c81,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom du ikke har avtale for remittering og OCR, ta kontakt med banken."
+aa4fb67e-3675-4742-b271-f3c66e883137,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+aa4fb67e-3675-4742-b271-f3c66e883137,p,p,Type:
+aa4fb67e-3675-4742-b271-f3c66e883137,b,p > b,Type:
+aa4fb67e-3675-4742-b271-f3c66e883137,p,p,Innbetalinger
+aa4fb67e-3675-4742-b271-f3c66e883137,p,p,Utbetalinger
+aa4fb67e-3675-4742-b271-f3c66e883137,p,p,Innbetalinger og utbetalinger
+aa4fb67e-3675-4742-b271-f3c66e883137,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å fylle ut skjema: https://haugesund-sparebank.no/skjema-for-regnskapsintegrasjon
+aa4fb67e-3675-4742-b271-f3c66e883137,a,p > a,https://haugesund-sparebank.no/skjema-for-regnskapsintegrasjon
+aa4fb67e-3675-4742-b271-f3c66e883137,span,p > a > span,https://haugesund-sparebank.no/skjema-for-regnskapsintegrasjon
+aa4fb67e-3675-4742-b271-f3c66e883137,p,p,"Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,Type:
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,b,p > b,Type:
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,Innbetalinger
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,Utbetalinger
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,Innbetalinger og utbetalinger
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,"Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å få en aktiveringskode mot BankConnect/Aritma. Dere skal bestille utbetalinger (Pain.001), avregninger (Camt. 54 debit), innbetalinger (Camt.054 credit) og avstemmingsfiler (Camt.53). Hvis banken har tekniske spørsmål kan du be dem kontakte oss på support@Aritma.com"
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,a,p > a,support@Aritma.com
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,- Activation code
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,- Bank registration number
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,For mer informasjon benytt følgende link:
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,p,p,"https://www.faster.dk/erhverv/homebanking/bank-connect/#:~:text=Bank%20Connect%20kan%20skabe%20forbindelse,ind%20i%20dit%20ERP%2Dsystem."
+6a3da41e-0945-4cf5-a798-f3ccacb351a0,a,p > a,"https://www.faster.dk/erhverv/homebanking/bank-connect/#:~:text=Bank%20Connect%20kan%20skabe%20forbindelse,ind%20i%20dit%20ERP%2Dsystem."
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,p,p,Type:
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,b,p > b,Type:
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,p,p,Innbetalinger
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,p,p,Utbetalinger
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,p,p,Innbetalinger og utbetalinger
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres i nettbanken.
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,p,p,Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,b,p > b,«Se snarveier»
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,b,p > b,«Koble til økonomisystem»
+b9f979b7-48c0-49c9-aefe-f6f07a5bc798,p,p," b,Type:
+1760edee-3c02-451c-981b-f9867caf5412,p,p,Innbetalinger
+1760edee-3c02-451c-981b-f9867caf5412,p,p,Utbetalinger
+1760edee-3c02-451c-981b-f9867caf5412,p,p,Innbetalinger og utbetalinger
+1760edee-3c02-451c-981b-f9867caf5412,p,p,Innmelding av bankintegrasjon mot @Model.BankName for bedrifter med nettbedriftavtale gjøres ved å fylle ut vedlagt skjema:
+1760edee-3c02-451c-981b-f9867caf5412,p,p,Bankintegrajson med nettbank for bedrifter
+1760edee-3c02-451c-981b-f9867caf5412,a,p > a,Bankintegrajson med nettbank for bedrifter
+1760edee-3c02-451c-981b-f9867caf5412,p,p,Innmelding av bankintegrasjon mot @Model.BankName for bedrifter som IKKE har nettbedriftavtale gjøres ved å fylle ut vedlagt skjema:
+1760edee-3c02-451c-981b-f9867caf5412,p,p,Bankintegrasjon for bedrifter uten nettbank for bedrifter
+1760edee-3c02-451c-981b-f9867caf5412,a,p > a,Bankintegrasjon for bedrifter uten nettbank for bedrifter
+1760edee-3c02-451c-981b-f9867caf5412,p,p,Den som signerer avtalen må ha fullmakt over bankkontoene som skal settes opp med bankintegrasjon. Dersom du ikke har avtale for remittering og OCR ta kontakt med banken.
+6db500d1-f70e-493c-a047-fb9629c5b44e,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+6db500d1-f70e-493c-a047-fb9629c5b44e,p,p,Type:
+6db500d1-f70e-493c-a047-fb9629c5b44e,b,p > b,Type:
+6db500d1-f70e-493c-a047-fb9629c5b44e,p,p,Innbetalinger
+6db500d1-f70e-493c-a047-fb9629c5b44e,p,p,Utbetalinger
+6db500d1-f70e-493c-a047-fb9629c5b44e,p,p,Innbetalinger og utbetalinger
+6db500d1-f70e-493c-a047-fb9629c5b44e,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å kontakte kunderådgiver i @Model.BankName og be om å bli knyttet til ERP-løsning mot Aritma.
+6db500d1-f70e-493c-a047-fb9629c5b44e,p,p,For videre informasjon benytt følgende link:
+6db500d1-f70e-493c-a047-fb9629c5b44e,p,p,https://www.vekselbanken.no/bedrift/betale/direkte-bankintegrasjon
+6db500d1-f70e-493c-a047-fb9629c5b44e,a,p > a,https://www.vekselbanken.no/bedrift/betale/direkte-bankintegrasjon
+6db500d1-f70e-493c-a047-fb9629c5b44e,p,p,"Dere vil få en tilbakemelding fra Aritma når løsningen er klar til bruk. Dersom dere ikke har avtale for remittering og OCR, ta kontakt med banken."
+4c938310-e0e8-448a-b535-fc8281c865b6,h3,h3,Enrollment - Bank Integration mot @Model.BankName
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,Type:
+4c938310-e0e8-448a-b535-fc8281c865b6,span,p > span,Type:
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,Inpayments
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,Payments
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,Inpayments and payments
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,"Bank integration registration with @Model.BankName is done by contacting your customer advisor at @Model.BankName and requesting an activation code for BankConnect/Aritma. You should place orders for payments (Pain.001), reconciliations (Camt.54 debit), receipts (Camt.054 credit), and reconciliation files (Camt.53). If the bank has technical questions, you can ask them to contact us at support@aritma.com."
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,"To set up the agreement, we need to receive the following information:"
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,- Activation code
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,- Function ID (= User ID/EDI agreement number)
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,- Bank registration number
+4c938310-e0e8-448a-b535-fc8281c865b6,p,p,You can find this information in your BankConnect agreement. The activation code will be sent to you via SMS or letter.
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,h3,h3,Innmelding - Bankintegrasjon mot @Model.BankName
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,Type:
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,b,p > b,Type:
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,Innbetalinger og utbetalinger
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,Innbetalinger
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,Utbetalinger
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,Innmelding av bankintegrasjon mot @Model.BankName gjøres ved å trykke på følgende link:
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,https://www.nykredit.dk/din-virksomhed/behov/daglig-drift/produkter/nykredit-erhverv-connect/bank-connect-formular
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,a,p > a,https://www.nykredit.dk/din-virksomhed/behov/daglig-drift/produkter/nykredit-erhverv-connect/bank-connect-formular
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,For å sette opp avtalen trenger vi å få tilsendt følgende informasjon:
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,- Activation code
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,- Function ID (= BrukerID/EDI avtalenummer)
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,- Bank registration number
+54b8d4ac-cb3a-492e-b762-fcdb22221e2b,p,p,Denne informasjonen finner du i din BankConnect-avtale. Activation code får en på SMS eller brev.

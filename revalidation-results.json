@@ -1,0 +1,315 @@
+{
+  "summary": {
+    "totalRevalidated": 20,
+    "nowFit": 12,
+    "stillDontFit": 8,
+    "improvement": "60.0%"
+  },
+  "results": [
+    {
+      "bankId": "3af29d96-e06c-43ff-9524-cc40b6769b13",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "1) Activation method: The Norwegian text explicitly says: \"Innmelding ... gjøres i nettbanken\" and \"Skjemaet bestilles under menyvalg ...\" which matches the master template’s `online_banking` activation method (enrollment is done in online banking, with a menu path).\n\n2) Representability with new features: Yes. The template’s service types are presented as separate lines (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger). This can be represented using `typeDisplayMode: \"list\"` and either:\n- `typeItems` with three labels (recommended, since the CSV text lists them explicitly), or\n- the boolean `serviceTypes` flags (less ideal because the bank template lists all three variants explicitly).\n\nThe embedded screenshot (`<img src=\"data:image/png;base64,...\">`) can be represented using the new `attachments` feature with an item using `dataUri` (and optionally a `name`/`description`).\n\nThe online banking menu path can be represented via the `online_banking` block using `activationLinkText` and `activationUrl` as the two quoted menu selections (even though `activationUrl` is semantically a URL in the master template, the template text prints it as a quoted string, so it can carry the second menu label).\n\n3) Remaining unsupported patterns: No additional sections (conditional forms, submission email, advisor contact, bankconnect order items, footer links) are present in the bank template. The only minor mismatch is semantic naming: the master template uses `activationUrl` for the second menu item, but the bank content is not an actual URL—still renderable without changing the template output.",
+      "identifiedActivationMethod": "online_banking",
+      "missingFeatures": [],
+      "suggestions": [
+        "Use `typeDisplayMode: \"list\"` + `typeItems` to mirror the bank’s exact three-line Type section.",
+        "Populate `attachments` with `{ \"name\": \"Nettbank-meny\", \"dataUri\": \"data:image/png;base64,...\" }` (optionally add a description).",
+        "For `online_banking`, set `activationLinkText` = \"Se snarveier\" and `activationUrl` = \"Koble til økonomisystem\" to reproduce the quoted menu path. If you want stricter semantics, consider a future master-template enhancement like `onlineBankingMenuPath: [..]`."
+      ]
+    },
+    {
+      "bankId": "ab331faa-0a6e-4888-b6ba-66463e9e15a6",
+      "originalFits": false,
+      "newFits": false,
+      "fits": false,
+      "reasoning": "Activation method is clearly 'contact_advisor' (\"gjøres ved å kontakte kunderådgiver ...\"). That part can be represented by the master template’s contact_advisor block, including an optional info URL.\n\nHowever, the source template repeats the same informational link many times and uses it in multiple roles: (1) as the Type line, (2) as separate service-type lines (Innbetalinger/Utbetalinger/Innbetalinger og utbetalinger) each with the same link, (3) appended at the end of the activation paragraph, (4) as a dedicated 'For mer informasjon...' line, (5) as a standalone line 'Informasjon Eika Kredittbank [..]', and (6) appended again to an additional note paragraph.\n\nWith the updated master template, you can model service types via typeItems (optionally with URLs) and you can model one post-Type info link via typeInfoUrl/typeInfoLinkText, and you can model one activation info link via activationUrl in contact_advisor. You can also place extra text in additionalNotes and add footerLinks.\n\nBut the master template cannot reproduce the exact repeated/inline placement pattern of the same link across multiple paragraphs/lines (especially the link appended at the end of arbitrary sentences and the standalone repeated link line) without either (a) allowing arbitrary rich markdown blocks per section, or (b) adding a feature to inject a reusable link snippet into multiple places. As a result, it cannot be represented fully/fidelity-accurate; it can only be normalized into a cleaner version (deduplicating the repeated link).",
+      "identifiedActivationMethod": "contact_advisor",
+      "missingFeatures": [
+        "Ability to repeat the same informational link in multiple distinct positions/lines (including inline at end of arbitrary paragraphs) without manual duplication outside the template structure",
+        "Support for multiple 'info links' within the Type section beyond a single typeInfoUrl (the source effectively uses the same info link as both the type label link and repeated standalone info lines)"
+      ],
+      "suggestions": [
+        "Normalize/deduplicate the repeated 'Informasjon Eika Kredittbank' link: use typeItems for the service types (each with the URL) and use activationUrl (contact_advisor) OR footerLinks for the single 'For mer informasjon' link, and move the remaining text into additionalNotes without repeating the link.",
+        "If exact fidelity is required, add a generic 'contentBlocks' (array of markdown strings) or 'reusableLinks' + 'linkPlacements' feature to allow injecting the same link snippet in multiple locations (e.g., after activation paragraph and after additional notes)."
+      ]
+    },
+    {
+      "bankId": "c11221c1-eea2-47a0-9a91-a7a44b8924be",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "The bank template is essentially a direct-link enrollment instruction with repeated references to the same link text/URL (“Direkte Bankintegrasjon”). The activation sentence matches the master template’s `direct_link` activation method (“…gjøres ved å trykke på følgende link…”). The “Type” content is presented as multiple lines (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger) each followed by the same linked label; this can be represented using the new `typeDisplayMode: \"list\"` together with `typeItems` where each item has a label (e.g., “Innbetalinger”) and the same URL. The final paragraph about signing authority and contacting the bank can be represented via `additionalNotes` (and optionally the repeated link can be moved to `footerLinks` if desired). No attachments are required. Overall, all content blocks can be mapped to existing sections (Type, Activation, Additional notes, optional Footer links) without losing information.",
+      "identifiedActivationMethod": "direct_link",
+      "missingFeatures": [],
+      "suggestions": [
+        "Use `typeDisplayMode: \"list\"` + `typeItems` to avoid the awkward repetition of the same link label for each service type; set each item’s `label` to the service (e.g., “Innbetalinger”) and `url` to the direct-link URL.",
+        "Put the final advisory paragraph (signing authority / contact bank if no remittance/OCR agreement) into `additionalNotes`.",
+        "If you want to preserve the extra standalone “Direkte Bankintegrasjon …” link lines, consolidate them into a single `footerLinks` entry (or keep only the Activation link to reduce duplication)."
+      ]
+    },
+    {
+      "bankId": "8dd68731-0d30-4a4a-b332-ef30895ea304",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "Activation text clearly instructs the user to contact their customer advisor at the bank to be connected to an ERP solution (\"kontakt kunderådgiver ... og be om å bli knyttet til ERP-løsning\"), which maps directly to the master template's `contact_advisor` activation method. The Type section lists three separate service types on separate lines (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger). This can be represented using the new `typeDisplayMode: \"list\"` together with `typeItems` to render exactly those lines (including the combined label). The remaining free-text paragraphs after the activation instructions can be placed into `additionalNotes` (as one or multiple entries) to preserve the wording about ZData feedback and the note about remittering/OCR agreements. No attachments or footer links are required for this template.",
+      "identifiedActivationMethod": "contact_advisor",
+      "missingFeatures": [],
+      "suggestions": [
+        "Use `typeDisplayMode: \"list\"` + `typeItems` with labels: [\"Innbetalinger\", \"Utbetalinger\", \"Innbetalinger og utbetalinger\"] to match the source formatting.",
+        "Put the two trailing paragraphs (ZData feedback + remittering/OCR note) into `additionalNotes` to preserve the extra guidance."
+      ]
+    },
+    {
+      "bankId": "cf439a83-b674-47ab-a179-2a53db97e3f9",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "1) Activation method: The text says enrollment is done by contacting the customer advisor at the bank and requesting to be connected to the ERP solution via Aritma. This matches the master template’s `contact_advisor` activation method exactly.\n\n2) Type section: The bank template lists three service types on separate lines: Innbetalinger, Utbetalinger, Bankavstemming. With the updated master template, this can be represented using `typeDisplayMode: \"list\"` and either (a) the built-in `serviceTypes` flags (supportsInpayments, supportsPayments, supportsBankReconciliation) or (b) `typeItems` with custom Norwegian labels. Since the source language is Norwegian and the built-in labels are English, `typeItems` is the best fit to preserve wording.\n\n3) Additional notes: The last two sentences (“Dere vil få en tilbakemelding…”, “Dersom dere ikke har avtale…”) are extra free-text guidance after the activation instructions. This can be represented via `additionalNotes` (array of paragraphs) in the master template.\n\nNo attachments, footer links, or info URLs are required for this specific template, but the updated master template supports them if needed.",
+      "identifiedActivationMethod": "contact_advisor",
+      "missingFeatures": [],
+      "suggestions": [
+        "Use `typeDisplayMode: \"list\"` + `typeItems` to keep the Norwegian service type labels (Innbetalinger/Utbetalinger/Bankavstemming) rather than the master template’s default English labels.",
+        "Place the final two guidance sentences into `additionalNotes` as separate entries to preserve paragraphing."
+      ]
+    },
+    {
+      "bankId": "4341ceeb-dd0a-4965-998c-d44272eeda91",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "Activation is clearly driven by a single URL (“gjøres via følgende link”) and the same URL is repeated as both the activation link and as “for more information”, which maps cleanly to activationMethod=direct_link plus an optional informational link after Type (typeInfoUrl/typeInfoLinkText) and/or footerLinks. The Type section in the bank text is essentially a list of service variants (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger) each pointing to the same URL; with the new typeDisplayMode='list' and typeItems (label+url), this can be represented. The final paragraph about signing authority and contacting the bank if no remittance/OCR agreement can be represented as additionalNotes (free text). No attachments are required. The only minor mismatch is that the source template redundantly repeats the same URL multiple times as standalone lines; the master template will represent the content without those redundant duplicate link-only lines, but all information is still preserved.",
+      "identifiedActivationMethod": "direct_link",
+      "missingFeatures": [],
+      "suggestions": [
+        "Use typeDisplayMode='list' with typeItems for: 'Innbetalinger', 'Utbetalinger', 'Innbetalinger og utbetalinger' (all with the same URL).",
+        "Set activationMethod='direct_link' with activationUrl pointing to the URL and activationLinkText e.g. 'Bestill bankintegrasjon' (or similar).",
+        "Place the signing-authority/remittering-OCR note into additionalNotes.",
+        "Optionally use typeInfoUrl/typeInfoLinkText or footerLinks for 'Informasjon bankintegrasjon' instead of repeating the same raw URL multiple times."
+      ]
+    },
+    {
+      "bankId": "7ec9a9ee-6cd4-4389-ae17-769e017bb9fc",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "1) Activation method: The text explicitly says: \"Innmelding ... gjøres i nettbanken\" and \"Skjemaet bestilles under menyvalg ...\" which matches the master template’s `online_banking` activation method (activation via online banking with optional menu path text).\n\n2) Representability with updated master template: Yes. The bank template contains:\n- Title with bank name → `{{bankName}}`.\n- Type section listing multiple service types on separate lines (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger). This can be represented using the NEW `typeDisplayMode: \"list\"` plus `typeItems` (custom labels in Norwegian). This is better than relying on `serviceTypes.*` because the CSV text is not a single consistent selection; it’s a list of offerings.\n- Activation section → `activationMethod: \"online_banking\"`. The menu path text can be represented by setting `activationLinkText` to the first menu label (\"Se snarveier\") and `activationUrl` (used as a second quoted string in the template) to the second menu label (\"Koble til økonomisystem\"). While `activationUrl` is semantically a URL, the master template’s online banking block prints it as plain text inside quotes, so it can carry the second menu item string without breaking rendering.\n- Embedded image → supported via NEW `attachments` with `dataUri` (base64) and a `name`.\n\n3) Remaining unsupported patterns: No additional sections (conditional forms, bankconnect ordering, advisor contact, footer links) are required by this bank template. The only minor mismatch is semantic: `activationUrl` is being used to store a menu label rather than a URL, but structurally it renders correctly and no new template feature is strictly required to represent the content.",
+      "identifiedActivationMethod": "online_banking",
+      "missingFeatures": [],
+      "suggestions": [
+        "Optionally add a dedicated field for online-banking menu paths (e.g., `onlineBankingMenuPath: [\"Se snarveier\", \"Koble til økonomisystem\"]`) to avoid overloading `activationUrl` with non-URL text, though the current template can still represent it."
+      ]
+    },
+    {
+      "bankId": "baea2e15-4290-4908-99e5-51a1f7dfe61f",
+      "originalFits": false,
+      "newFits": false,
+      "fits": false,
+      "reasoning": "Activation is clearly form-based: the text repeatedly says enrollment is done by filling out a form (“fylle ut skjema”) and provides a URL. This maps to activationMethod = \"form\" with activationUrl/activationLinkText.\n\nThe Type section in the bank template is essentially a list of service types (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger) each pointing to the same URL. With the new features, this can be represented using typeDisplayMode = \"list\" and typeItems containing those labels with the shared URL. The initial “Type: [url]” line is redundant but can be approximated by either (a) using typeInfoUrl/typeInfoLinkText for a “more info” link, or (b) including a typeItem like {label: \"Type\", url: ...} (though that’s semantically odd).\n\nHowever, the template contains additional free-text guidance tied to the form (signatory must have authority; contact bank if no remittance/OCR agreement) plus an extra trailing line that repeats the activation sentence but introduces a different domain (luster-sparebank.no) while still rendering the sgsparebank.no link in markdown. The master template’s form activation block only supports submissionEmail/submissionInstructions (and those render only when hasAttachedForm=true) and does not provide a general-purpose “extra paragraphs under Activation” field. Also, there is no mechanism to express conflicting/mismatched raw URL vs markdown link target as shown in the last line.\n\nTherefore, even with the new features, the core structure mostly maps, but the remaining activation-related notes and the inconsistent duplicate activation URL line cannot be faithfully represented without either (1) extending the template with an activationNotes field (rendered for all form cases), or (2) moving those notes into additionalNotes (but that would place them after Attachments / at the end, not directly under Activation, changing structure).",
+      "identifiedActivationMethod": "form",
+      "missingFeatures": [
+        "Ability to include arbitrary activation-specific paragraphs/notes under the Activation section for activationMethod=\"form\" (not only via submissionInstructions gated by hasAttachedForm)",
+        "Ability to represent multiple/duplicate activation instructions with different URLs (or to model multiple activation URLs) without using conditionalPaths",
+        "Ability to preserve malformed/inconsistent link formatting (raw URL differs from markdown link target) if fidelity is required"
+      ],
+      "suggestions": [
+        "Add a field like activationNotes (string/array) rendered inside the Activation block for all activation methods (especially \"form\") to capture guidance such as signatory authority and OCR/remittance caveats.",
+        "If multiple valid form URLs exist, model them via conditionalPaths (e.g., per bank/branch/region) or add support for activationUrls as an array.",
+        "Normalize the source content by choosing one canonical activation URL; fix the last line’s mismatch (luster-sparebank.no vs sgsparebank.no) before templating."
+      ]
+    },
+    {
+      "bankId": "bd68d80b-00fa-46eb-ad1c-9a3f50a4e141",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "1) Activation method: The text explicitly says enrollment is done in online banking (\"Innmelding ... gjøres i nettbanken.\") and then provides the menu path (\"Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»\"). This maps directly to activationMethod = \"online_banking\" with activationLinkText and activationUrl used as the two menu labels.\n\n2) Representability with new features: Yes. The template’s Type section is currently shown as separate lines (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger). With the new typeDisplayMode = \"list\" and typeItems, you can reproduce exactly those three bullet/list entries (and keep the Norwegian labels). The embedded image can be represented via attachments using a dataUri entry (base64). The rest of the content is covered by the existing online_banking activation block.\n\n3) Remaining unsupported patterns: No unique structures remain. There are no conditional form paths, no advisor/bankconnect requirements, no extra footer links, and no additional notes beyond what the master template can already express. The only nuance is that the bank template lists three service types simultaneously (including the combined one), which is logically redundant but still representable as custom typeItems.",
+      "identifiedActivationMethod": "online_banking",
+      "missingFeatures": [],
+      "suggestions": [
+        "Use typeDisplayMode=\"list\" with typeItems to mirror the three separate Type lines exactly (even if redundant).",
+        "Populate attachments with a single item using dataUri for the embedded PNG (and optionally add a name/description like \"Menyvalg i nettbank\").",
+        "Set activationLinkText=\"Se snarveier\" and activationUrl=\"Koble til økonomisystem\" to match the quoted menu selections in the online_banking block."
+      ]
+    },
+    {
+      "bankId": "9ae67a8b-4124-4d43-9484-503f4d359f63",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "1) Activation method: The text explicitly says “Innmelding ... gjøres i nettbanken” (enrollment is done in online banking) and then specifies the menu path (“Skjemaet bestilles under menyvalg «Se snarveier» og «Koble til økonomisystem»”). This maps directly to activationMethod = \"online_banking\" with activationLinkText and activationUrl used as the two quoted menu selections.\n\n2) Representability with updated master template: \n- Title: Maps to bankName.\n- Type section: The bank template lists three separate service types on separate lines (“Innbetalinger”, “Utbetalinger”, “Innbetalinger og utbetalinger”). The updated master supports list display via typeDisplayMode = \"list\" and can represent these as explicit typeItems (custom labels) to match the exact Norwegian wording and the fact they are separate bullets/lines.\n- Activation section: Can be represented with activationMethod = \"online_banking\" and by setting activationLinkText = \"Se snarveier\" and activationUrl = \"Koble til økonomisystem\" (even though activationUrl is semantically a URL, the template text for online_banking prints it as a quoted second menu selection, so it works for this bank’s content).\n- Embedded image: The bank template includes an inline <img src=\"data:image/png;base64,...\">. The updated master supports attachments with embedded images via dataUri, so this can be placed under the Attachments section.\n\n3) Remaining unsupported patterns: The only notable difference is that the bank template places the image inline immediately after the menu instructions, while the master template renders images only inside the optional “## Attachments” section (i.e., not inline within Activation). This is a placement/formatting mismatch, not a content mismatch. If strict inline placement is required, the current master template cannot reproduce that exact layout; otherwise, the content is fully representable.",
+      "identifiedActivationMethod": "online_banking",
+      "missingFeatures": [],
+      "suggestions": [
+        "If exact inline image placement is required (image directly under Activation instructions rather than in a separate Attachments section), add support for an \"activationInlineMedia\" (or similar) block that can render images within the Activation section for online_banking (and potentially other methods).",
+        "Optionally rename activationUrl/activationLinkText for online_banking to something like activationMenuPath = [\"Se snarveier\", \"Koble til økonomisystem\"] to avoid overloading a field named \"Url\" with non-URL text."
+      ]
+    },
+    {
+      "bankId": "61a7ebba-735a-489a-a348-cf7b00777008",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "Activation text clearly instructs the customer to contact their customer advisor at the bank and request connection to the ERP solution via Aritma. This maps directly to the master template’s activationMethod = \"contact_advisor\" block.\n\nThe Type section in the bank template lists three separate lines: “Innbetalinger”, “Utbetalinger”, and “Innbetalinger og utbetalinger”. With the updated master template, this can be represented using typeDisplayMode = \"list\" and typeItems containing these three labels (no URLs needed). This reproduces the same list-style presentation.\n\nThe remaining free-text paragraphs (“Dere vil få en tilbakemelding…”, and “Dersom du ikke har avtale…”) can be placed into additionalNotes (as one or two entries) so they appear after the activation section, matching the original structure.\n\nNo attachments, footer links, or info URLs are required for this specific template, but they are optional anyway.",
+      "identifiedActivationMethod": "contact_advisor",
+      "missingFeatures": [],
+      "suggestions": [
+        "Populate typeDisplayMode = \"list\" and set typeItems to exactly the three lines from the source template to avoid any semantic interpretation of serviceTypes flags.",
+        "Put the last two sentences/paragraphs into additionalNotes to preserve wording and placement after the activation instructions."
+      ]
+    },
+    {
+      "bankId": "c225fafd-9678-494e-a7f4-71052634fba7",
+      "originalFits": false,
+      "newFits": false,
+      "fits": false,
+      "reasoning": "Activation method is clearly \"contact_advisor\": the text says enrollment is done by contacting the customer advisor at the bank and requesting connection to ERP via Aritma. The UPDATED master template can represent most of the content: (1) Type section can be represented using typeDisplayMode=\"list\" and typeItems containing the four service-type lines, each with the same URL. (2) The activation section can be represented with activationMethod=\"contact_advisor\" and activationUrl set to the same info URL (it will render as “For more information”). (3) The repeated standalone URL lines can be approximated via footerLinks (or omitted as duplicates).\n\nHowever, the bank template contains an extra free-text paragraph at the end (“Dere vil få en tilbakemelding… Dersom dere ikke har avtale…”) that is not a link list and not part of the activationMethod blocks. The master template only supports extra text via additionalNotes, but additionalNotes is rendered AFTER attachments and footerLinks, i.e., after the bottom links. In the source template, this paragraph appears after a standalone link line, effectively placing it after (or between) link elements. If you need to preserve the exact ordering/structure (links, then paragraph), the current master template cannot reproduce that layout exactly. If exact ordering is not required, you could still include that paragraph in additionalNotes and include the URL in footerLinks, but the rendered order would differ.\n\nAdditionally, the bank template has a “Type:” line that is actually just a URL (not a label + link), and then separate lines for each service type with the same URL. The master template can represent the service types with typeItems, but it cannot represent an extra “Type: <url>” line inside the Type section unless you treat it as typeInfoUrl (which would render as “For more information: <linkText>” rather than “Type: <url>”). So you can represent the information, but not the exact phrasing/format of that specific line.",
+      "identifiedActivationMethod": "contact_advisor",
+      "missingFeatures": [
+        "Ability to place arbitrary free-text notes at a specific position (e.g., after footer links or between repeated link lines) rather than only after attachments/footerLinks via additionalNotes",
+        "Ability to render a raw URL line (or a custom-labeled URL line like \"Type: <url>\") inside the Type section without forcing the \"For more information\" phrasing"
+      ],
+      "suggestions": [
+        "Add a feature like \"typeExtraLines\" (array of markdown strings) or allow typeInfoUrl to render with a customizable prefix/label (e.g., \"Type:\" instead of \"For more information:\")",
+        "Allow additionalNotes to be positioned (e.g., notesBeforeFooterLinks / notesAfterFooterLinks) or introduce a generic \"contentBlocks\" array to preserve ordering of paragraphs and links"
+      ]
+    },
+    {
+      "bankId": "c0e4b7ca-014a-4d1b-bda6-1cd2271a4a7f",
+      "originalFits": false,
+      "newFits": false,
+      "fits": false,
+      "reasoning": "The bank text clearly instructs the customer to contact their Cash Management advisor at the bank to set up the integration, which maps to the master template’s `contact_advisor` activation method. However, the provided bank template has no explicit “Type” (services) section content at all, while the master template always renders a Type section (either from `typeItems` or from `serviceTypes.*`). Unless you can supply `typeItems` or `serviceTypes` data (even a placeholder), the output will not match the source template. Additionally, the bank template references an attachment (“see the following attachment for more information (in Swedish)”) but does not provide an actual attachment name/URL/data; the master template can represent attachments only if attachment metadata is provided. Finally, the source template contains duplicated paragraphs (the same sentence repeated twice). The master template cannot intentionally duplicate the same paragraph in the Activation section without adding a custom free-text block or a repeat mechanism; it will render the contact-advisor paragraph once.",
+      "identifiedActivationMethod": "contact_advisor",
+      "missingFeatures": [
+        "Ability to omit the entire Type section when no type/service information is provided",
+        "Ability to reproduce intentional duplicated/echoed paragraphs in the Activation section without custom free-text blocks",
+        "Attachment reference without actual attachment metadata (cannot be rendered unless attachment name/url/dataUri is provided)"
+      ],
+      "suggestions": [
+        "Add a flag like `hideTypeSection` (or allow `typeItems` to be an explicit empty array that suppresses rendering) so templates with no service-type info can match the source.",
+        "If the duplication is not intentional, deduplicate the bank template content at source; if it is intentional, add an `activationAdditionalText` (free-text) field or a `repeatActivationText` capability.",
+        "Provide the attachment as `attachments: [{ name, url|dataUri, description: 'in Swedish' }]` so the master template can render the referenced document."
+      ]
+    },
+    {
+      "bankId": "5abd3967-5ecb-4c18-99fc-dc48dddfa068",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "Activation method: The text says enrollment is done by filling out an attached form via a link (“fylle ut vedlagt skjema … på følgende link”), which maps to activationMethod = \"form\" with a form URL (activationUrl + activationLinkText). \n\nType section: The bank template lists multiple service types as separate lines, each linking to the same URL (“Bankintegrasjon”). With the new features, this can be represented using typeDisplayMode = \"list\" and typeItems as an array of labeled items (each with the same url). This covers:\n- Bankintegrasjon\n- Innbetalinger\n- Utbetalinger\n- Innbetalinger og utbetalinger\nEach can be a typeItem with label in Norwegian and url set.\n\nAdditional repeated links: The template repeats “Bankintegrasjon [Bankintegrasjon](Bankintegrasjon)” and ends with a paragraph plus another “Bankintegrasjon” link. These can be represented as footerLinks (one or multiple identical links if you want to preserve repetition) and/or additionalNotes (for the paragraph about signing authority and contacting the bank). \n\nOverall, all content blocks in the bank template can be mapped to existing master-template sections using the updated capabilities (custom typeItems in list mode, form activation, and footerLinks/additionalNotes).",
+      "identifiedActivationMethod": "form",
+      "missingFeatures": [],
+      "suggestions": [
+        "Use typeDisplayMode=\"list\" with typeItems (labels in Norwegian) all pointing to the same URL to mirror the repeated linked lines.",
+        "Put the final advisory paragraph (about signing authority/remittering/OCR) into additionalNotes, and include the trailing link as a footerLink (or as a typeInfoUrl if you prefer it immediately after Type).",
+        "If you need to preserve the exact repeated standalone line “Bankintegrasjon [Bankintegrasjon](Bankintegrasjon)” in the middle, model it as an additionalNotes entry or a footerLink; the master template doesn’t have a dedicated mid-body ‘extra link line’ section, but additionalNotes covers it cleanly."
+      ]
+    },
+    {
+      "bankId": "b83fe7c3-fdc8-4949-9fc0-2a652af694a3",
+      "originalFits": false,
+      "newFits": false,
+      "fits": false,
+      "reasoning": "Activation method can be mapped to the master template as `form` with `hasAttachedForm=true` and `submissionEmail=post@paretobank.no`. However, the source template’s “Type” section is not actually service types; it is a repeated email link presented as if it were type information, and then the service types (Innbetalinger/Utbetalinger/Innbetalinger og utbetalinger) are each followed by the same email link. The master template can list service types via `typeItems` and can include URLs per item, but it cannot represent “service type item + separate contact email link” unless that email is modeled as the item URL (which would be semantically wrong) or unless the template supports per-type extra text/secondary link.\n\nAdditionally, the bank template contains multiple standalone lines that are just the same email link repeated (e.g., `Type: [post@paretobank.no]...` and repeated `[post@paretobank.no](post@paretobank.no)` lines). The master template has no generic freeform blocks inside the Type section to reproduce these repeated contact-link lines exactly.\n\nThe last line is a proper informational URL to paretobank.no; that can be represented as a `footerLinks` entry (or as `typeInfoUrl` if it is intended to be “more info about type”), but the preceding “For mer informasjon…” line points to the email again, which is not a normal info URL and would not be a good fit for `typeInfoUrl`.\n\nSo: the core onboarding flow (fill attached form + send to email + extra note + footer link) fits, but the exact structure/pattern of the Type section and repeated email-link lines cannot be fully represented without either losing fidelity or misusing fields.",
+      "identifiedActivationMethod": "form",
+      "missingFeatures": [
+        "Ability to include a dedicated contact email (or contact link) field separate from service type listing",
+        "Ability to attach per-type secondary text/link (e.g., each service type followed by the same email link on its own line)",
+        "Ability to render arbitrary repeated standalone lines/links within the Type section (freeform blocks)"
+      ],
+      "suggestions": [
+        "Add a `contactEmail` (and/or `contactLinks`) field rendered near Type/Activation so repeated email links are not embedded into `typeItems`.",
+        "Extend `typeItems` schema to support `secondaryText` / `secondaryLink` per item (e.g., `{ label, url, secondaryLabel, secondaryUrl }`).",
+        "Optionally add a `typeAdditionalLines` (array of markdown strings) to allow banks that provide non-standard Type formatting to be represented without hacks."
+      ]
+    },
+    {
+      "bankId": "92cfc02d-6043-4b6a-84f8-d6d34cb23926",
+      "originalFits": false,
+      "newFits": false,
+      "fits": false,
+      "reasoning": "Identified activation method is clearly **bankconnect**: the text asks the customer to contact their advisor to get an activation code for BankConnect/Aritma, lists what to order (Pain.001, Camt.54 debit, Camt.054 credit, Camt.53), provides a support email for technical questions, and lists required information (Activation code, Function ID, Bank registration number) followed by the standard note about finding it in the agreement and receiving the activation code via SMS/letter.\n\nWith the updated master template, most of the meaningful content can be represented:\n- **Type section**: can be represented using `typeDisplayMode: \"list\"` and `typeItems` where each item has label + url (the bank template repeats the same link for multiple type lines).\n- **Activation section (bankconnect)**: can be represented using `activationMethod: \"bankconnect\"`, `orderItems`, `supportEmail`, and `requiredInfo`. The optional `bankconnectInfoUrl/bankconnectInfoLinkText` can cover the “For more information…” line.\n\nHowever, the extracted bank template contains multiple repeated standalone link lines (e.g., “Bestill Bank Connect Jyske Bank [link]”, “Informasjon Bank Connect [link]”, and many occurrences of the same link appended to unrelated sentences and even list items). The master template does not have a generic mechanism to inject arbitrary repeated links throughout the body or to append a link to every bullet/paragraph. It supports a single activation link (for direct_link/form), a single bankconnect info link, attachments, additionalNotes (plain text), and footerLinks (links at the bottom). None of these map cleanly to the pattern of pervasive, repeated inline links after nearly every sentence/bullet.\n\nSo: the core instruction content fits, but the template cannot be represented *fully* (verbatim/structurally) because of these repeated inline-link artifacts/placements.",
+      "identifiedActivationMethod": "bankconnect",
+      "missingFeatures": [
+        "Ability to place arbitrary inline links repeatedly within paragraphs and list items (e.g., append the same link after many sentences/bullets)",
+        "Support for multiple distinct informational link blocks/titles within the Activation section beyond the single bankconnectInfoUrl/bankconnectInfoLinkText",
+        "Ability to model mixed/duplicated content blocks (standalone link lines) in the middle of sections without treating them as footerLinks or additionalNotes"
+      ],
+      "suggestions": [
+        "If the repeated links are CSV extraction artifacts, normalize the source by keeping only: (1) Type list items with the link, (2) one activation link (if needed), and (3) one bankconnect info link; then it will fit the master template.",
+        "If the repeated links are intentional, add a new field like `inlineLinks` or `contentBlocks` (array of rich blocks: paragraph/list/link) to allow arbitrary placement of link-only lines and inline link repetition.",
+        "Use `footerLinks` only for true bottom-of-page links; it cannot replicate links interleaved throughout the activation text."
+      ]
+    },
+    {
+      "bankId": "225693e6-e46c-4246-87cb-e3bb34120b14",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "1) Activation method: The Norwegian text explicitly says: \"Innmelding ... gjøres i nettbanken\" and \"Skjemaet bestilles under menyvalg ...\" which matches the master template’s `online_banking` activation method (activation via online banking with menu guidance).\n\n2) Representability with updated master template: Yes. The template’s service types are listed as separate lines (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger). This can be represented using `typeDisplayMode: \"list\"` and either:\n- `typeItems` with three custom labels (recommended, since the bank template lists all three explicitly), or\n- the boolean `serviceTypes` flags (less ideal because it would normally output only the applicable types, not all three simultaneously).\n\nThe embedded image (`<img src=\"data:image/png;base64,...\">`) can be represented using the new `attachments` feature with `dataUri` (embedded base64 image). The online-banking menu instruction can be represented via `activationLinkText` and `activationUrl` fields in the `online_banking` block, although the master template currently renders it as: \"The form is ordered under menu selection \\\"{{activationLinkText}}\\\" and \\\"{{activationUrl}}\\\"\". If you set `activationLinkText = \"Se snarveier\"` and `activationUrl = \"Koble til økonomisystem\"`, you can reproduce the meaning.\n\n3) Remaining unsupported patterns: No structural blockers remain. The only minor mismatch is that the bank template uses Norwegian punctuation/quotes (« ») and a slightly different phrasing than the master template’s fixed sentence for `online_banking`, but this is a localization/text-variation issue rather than a missing structural feature.",
+      "identifiedActivationMethod": "online_banking",
+      "missingFeatures": [],
+      "suggestions": [
+        "Use `typeDisplayMode: \"list\"` with `typeItems` to exactly mirror the three separate Type lines as written in the bank template.",
+        "Store the screenshot as `attachments: [{ name: \"Nettbank menyvalg\", dataUri: \"data:image/png;base64,...\" }]`.",
+        "If exact Norwegian phrasing/quote style must match the source, consider adding a per-bank override/custom text field for the `online_banking` instruction sentence (localization/wording override), even though structurally it already fits."
+      ]
+    },
+    {
+      "bankId": "e22ae930-9a53-4f5f-8cc0-a1abb89c6b22",
+      "originalFits": false,
+      "newFits": false,
+      "fits": false,
+      "reasoning": "1) Activation method: The text explicitly says enrollment is done by clicking a link (\"gjøres ved å trykke på følgende link\"), which maps to the master template’s activationMethod = \"direct_link\". However, the bank template also contains a Razor/C# code block that dynamically constructs the activation URL using Model.ClientName/Model.BankBalances/Model.Receivables/Model.Payments. The master template expects a ready activationUrl string and cannot itself compute/build URLs from parameters.\n\n2) Representability with new features: Parts of the content can be represented:\n- The repeated service/type lines (Innbetalinger og utbetalinger / Innbetalinger / Utbetalinger) can be represented via typeItems and optionally typeDisplayMode=\"list\".\n- The repeated link label \"Innmeldingsskjema DNB\" can be represented as the label in typeItems and as activationLinkText.\nBut the template’s structure is messy/redundant (multiple repeated lines with the same link) and includes a dynamic URL-generation snippet; the master template does not support embedding executable code or parameterized URL composition.\n\n3) Remaining unsupported patterns: The Razor code block and the need to generate a URL from multiple model fields is not supported. Also, the bank template mixes multiple 'Type:' headings/lines and repeated standalone link lines that don’t map cleanly to a single Type section + single Activation section without either (a) preprocessing/normalization or (b) adding a feature for arbitrary extra paragraphs/blocks in between sections.",
+      "identifiedActivationMethod": "direct_link",
+      "missingFeatures": [
+        "Support for dynamically generating activationUrl from multiple input fields (templated URL composition / computed URLs)",
+        "Support for embedding or representing Razor/C# code blocks (or an equivalent expression language) in content",
+        "Ability to represent multiple repeated/loose link lines and ad-hoc sentences as structured fields without preprocessing (needs a generic 'freeformBlocks' or similar)"
+      ],
+      "suggestions": [
+        "Precompute the DNB activationUrl outside the master template (in code/config) and pass it in as activationUrl; remove the Razor snippet from the content source.",
+        "Normalize the bank text into: (a) Type section using typeItems (e.g., Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger) with the same URL, and (b) Activation section using direct_link once.",
+        "If you must preserve extra standalone lines (e.g., the authorization sentence), map them into additionalNotes; if more complex interleaving is required, add a generic 'contentBlocks' feature to the master template."
+      ]
+    },
+    {
+      "bankId": "1ac02d9d-1db7-45c5-af29-7cff7297eaa6",
+      "originalFits": false,
+      "newFits": true,
+      "fits": true,
+      "reasoning": "The bank template is essentially a direct-link enrollment instruction with repeated references to the same link text/URL (“Direkte Bankintegrasjon”). The activation sentence explicitly says enrollment is done by clicking a link, which maps cleanly to activationMethod = \"direct_link\" with activationLinkText/activationUrl.\n\nThe “Type” content is presented as multiple service-type lines (Innbetalinger, Utbetalinger, Innbetalinger og utbetalinger), each followed by the same linked label. This can be represented using the new typeDisplayMode = \"list\" and typeItems as an array of custom labels each optionally linking to the same URL.\n\nThe remaining free-text note about signing authority and contacting the bank if missing remittance/OCR agreements can be represented via additionalNotes (as a paragraph). The trailing repeated link can be represented either by (a) including it as a footerLinks entry, or (b) omitting the redundant repetition since the activation link is already present; if strict fidelity is required, footerLinks covers it.\n\nNo attachments are required by the source template, and there are no conditional form paths or bankconnect-specific required-info structures.",
+      "identifiedActivationMethod": "direct_link",
+      "missingFeatures": [],
+      "suggestions": [
+        "Use typeDisplayMode=\"list\" with typeItems like: [{\"label\":\"Innbetalinger\",\"url\":\"<Direkte Bankintegrasjon URL>\"},{\"label\":\"Utbetalinger\",\"url\":\"<...>\"},{\"label\":\"Innbetalinger og utbetalinger\",\"url\":\"<...>\"}] to mirror the repeated service lines.",
+        "Put the signing-authority/OCR note into additionalNotes. If you need to preserve the final repeated link exactly as in the source, add it as footerLinks (or add it as an extra additionalNotes line containing the link).",
+        "If the literal line “Type: [Direkte Bankintegrasjon](...)” must be preserved exactly (including the word “Type:” on the same line), consider setting typeDisplayMode=\"single_line\" with a single typeItem; otherwise the master template’s “## Type” section heading will differ slightly in formatting."
+      ]
+    },
+    {
+      "bankId": "5a757bc0-e96e-4d3c-ab47-ec14f5b6573c",
+      "originalFits": false,
+      "newFits": false,
+      "fits": false,
+      "reasoning": "Activation-wise, the content describes enrollment by sending an email to a specific address and including certain information. None of the supported activation methods in the master template model an email-based enrollment as the primary mechanism. The closest existing option is \"form\" (with submissionEmail), but that assumes completing a form (attached or linked) and then submitting it—this template has no form, only an email instruction. \n\nThe Type section can be represented using the new \"typeDisplayMode\" + \"typeItems\" (three separate lines, each with a link). The required information list can be represented only if we map it into an existing structure; however, the master template only has a dedicated \"requiredInfo\" block inside the \"bankconnect\" activation method, not for other activation methods. If we force activationMethod=bankconnect just to get requiredInfo, the surrounding bankconnect text (activation code, ordering items, etc.) would be wrong.\n\nThe template also contains multiple repeated generic links labeled \"Bankintegrasjon\" after many lines, plus a standalone \"Bankintegrasjon\" link near the end. The master template supports a single typeInfoUrl and a list of footerLinks, but it cannot attach the same link repeatedly to arbitrary sentences throughout the body without changing the template.",
+      "identifiedActivationMethod": "unknown",
+      "missingFeatures": [
+        "Activation method for \"send an email to enroll\" (email-based enrollment without a form)",
+        "A generic \"required information\" / \"include the following\" bullet list that is not tied specifically to the bankconnect activation method",
+        "Ability to append the same contextual link (e.g., \"[Bankintegrasjon](...)\" ) repeatedly inline after multiple arbitrary paragraphs/lines",
+        "Support for multiple separate Type lines each followed by its own link while also keeping the exact original formatting (can be approximated via typeItems, but not the repeated trailing links pattern)"
+      ],
+      "suggestions": [
+        "Add a new activationMethod such as \"email\" (or \"contact_email\") with fields like submissionEmail, submissionInstructions, and optional infoUrl/linkText.",
+        "Add a top-level (activation-method-agnostic) field like \"requiredInfo\" (or \"infoToInclude\") rendered under Activation for any activation method.",
+        "Add an optional field to support a repeated \"context link\" appended to multiple lines (or, more simply, stop repeating it in the source and render it once as typeInfoUrl and/or footerLinks).",
+        "If exact fidelity is required, introduce a \"customBodyMarkdown\" escape hatch for bank-specific freeform content; otherwise normalize the content to the master template’s structure (Type items + Activation email instructions + one info link)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "banks": {
+    "bn-bank": {
+      "bankName": "BN Bank",
+      "serviceTypes": {
+        "supportsInpayments": true,
+        "supportsPayments": true,
+        "supportsBoth": true,
+        "supportsBankReconciliation": true
+      },
+      "activationMethod": "contact_advisor",
+      "activationUrl": "https://example.com/activate-bn-bank",
+      "activationLinkText": "Activate BN Bank Integration",
+      "conditionalPaths": null,
+      "requiredInfo": null,
+      "supportEmail": "support@aritma.com",
+      "additionalNotes": [
+        "The person signing the agreement must have authorization over the bank accounts to be set up with bank integration.",
+        "Test test hei kult"
+      ],
+      "connector": null,
+      "country": null,
+      "bic": null,
+      "languageVariants": {
+        "no": {
+          "name": "Norwegian",
+          "markdown": "",
+          "overrides": {
+            "additionalNotes": [
+              "The person signing the agreement must have authorization over the bank accounts to be set up with bank integration.",
+              "heegawgdawda"
+            ]
+          }
+        }
+      },
+      "defaultVariant": "no"
+    },
+    "flekkefjord-sparebank": {
+      "bankName": "Flekkefjord Sparebank",
+      "serviceTypes": {
+        "supportsInpayments": true,
+        "supportsPayments": true,
+        "supportsBoth": true,
+        "supportsBankReconciliation": false
+      },
+      "activationMethod": "contact_advisor",
+      "activationUrl": "https://flekkefjordsparebank.no/bedrift/dagligbank/regnskapsintegrasjon/",
+      "activationLinkText": "Registration form",
+      "conditionalPaths": null,
+      "requiredInfo": null,
+      "supportEmail": "support@aritma.com",
+      "additionalNotes": [
+        "The person signing the agreement must have authorization over the bank accounts to be set up with bank integration.",
+        "If you do not have an agreement for remittance and OCR, please contact the bank."
+      ]
+    },
+    "vekselbanken": {
+      "bankName": "Vekselbanken",
+      "serviceTypes": {
+        "supportsInpayments": true,
+        "supportsPayments": true,
+        "supportsBoth": true,
+        "supportsBankReconciliation": false
+      },
+      "activationMethod": "contact_advisor",
+      "activationUrl": "https://www.vekselbanken.no/bedrift/betale/direkte-bankintegrasjon",
+      "activationLinkText": null,
+      "conditionalPaths": null,
+      "requiredInfo": null,
+      "supportEmail": "support@aritma.com",
+      "additionalNotes": [
+        "You will receive confirmation from Aritma when the solution is ready for use.",
+        "If you do not have an agreement for remittance and OCR, please contact the bank."
+      ]
+    },
+    "nordea": {
+      "bankName": "Nordea",
+      "serviceTypes": {
+        "supportsInpayments": true,
+        "supportsPayments": true,
+        "supportsBoth": true,
+        "supportsBankReconciliation": false
+      },
+      "activationMethod": "bankconnect",
+      "activationUrl": null,
+      "activationLinkText": null,
+      "conditionalPaths": null,
+      "requiredInfo": [
+        "Activation code",
+        "Function ID (= User ID/EDI agreement number)",
+        "Bank registration number"
+      ],
+      "supportEmail": "support@aritma.com",
+      "additionalNotes": []
+    },
+    "sparebank-1": {
+      "bankName": "SpareBank 1",
+      "serviceTypes": {
+        "supportsInpayments": true,
+        "supportsPayments": true,
+        "supportsBoth": true,
+        "supportsBankReconciliation": false
+      },
+      "activationMethod": "form",
+      "activationUrl": null,
+      "activationLinkText": null,
+      "conditionalPaths": [
+        {
+          "condition": "For businesses with online banking agreement",
+          "url": "https://example.com/with-agreement",
+          "linkText": "Bank integration with online banking"
+        },
+        {
+          "condition": "For businesses without online banking agreement",
+          "url": "https://example.com/without-agreement",
+          "linkText": "Bank integration without online banking"
+        },
+        {
+          "condition": "For businesses without online banking agreement",
+          "url": "https://example.com/without-agreement",
+          "linkText": "Bank integration without online banking"
+        }
+      ],
+      "requiredInfo": null,
+      "supportEmail": "support@aritma.com",
+      "additionalNotes": [
+        "The person signing the agreement must have authorization over the bank accounts."
+      ]
+    },
+    "dnb": {
+      "bankName": "DNB",
+      "serviceTypes": {
+        "supportsInpayments": true,
+        "supportsPayments": true,
+        "supportsBoth": true,
+        "supportsBankReconciliation": true
+      },
+      "activationMethod": "direct_link",
+      "activationUrl": "https://www.dnb.no/bedrift/dagligbank/betaling/tjenestebutikken",
+      "activationLinkText": "Innmelding bankintegrasjon",
+      "conditionalPaths": null,
+      "requiredInfo": null,
+      "supportEmail": "support@aritma.com",
+      "additionalNotes": [
+        "Lenken krever parametere: erp, kontoinfoval, innbetalingerval, utbetalingerval.",
+        "Bygg gjerne en kundespesifikk lenke som: https://www.dnb.no/bedrift/dagligbank/betaling/tjenestebutikken?erp={erpNavn}&kontoinfoval={bankBalancesLower}&innbetalingerval={receivablesLower}&utbetalingerval={paymentsLower}.",
+        "Den som signerer avtalen må ha fullmakt over bankkontoene."
+      ]
+    },
+    "lillesand-sparebank": {
+      "bankName": "Lillesand Sparebank",
+      "serviceTypes": {
+        "supportsInpayments": true,
+        "supportsPayments": true,
+        "supportsBoth": true,
+        "supportsBankReconciliation": true
+      },
+      "activationMethod": "form",
+      "activationUrl": null,
+      "activationLinkText": null,
+      "conditionalPaths": null,
+      "requiredInfo": null,
+      "supportEmail": null,
+      "additionalNotes": [],
+      "connector": "evry",
+      "country": "Norway",
+      "bic": "LILLNO21",
+      "languageVariants": null,
+      "defaultVariant": null
+    }
+  }
+}

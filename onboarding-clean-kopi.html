@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bank Integration Onboarding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Inter", system-ui, sans-serif;
+        font-size: 15px;
+        line-height: 1.7;
+        color: #1a1a1a;
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 3rem 1.5rem;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .onboarding-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 2rem;
+        color: #000;
+      }
+
+      .section {
+        margin-bottom: 1.5rem;
+      }
+
+      .label {
+        font-weight: 500;
+        margin-bottom: 0.25rem;
+      }
+
+      .service-types {
+        color: #555;
+      }
+
+      p {
+        margin-bottom: 1rem;
+      }
+
+      a {
+        color: #0066cc;
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .file-types {
+        margin: 1rem 0 1rem 1.25rem;
+        color: #333;
+      }
+
+      .file-types li {
+        margin-bottom: 0.35rem;
+      }
+
+      .support-note {
+        font-size: 0.9rem;
+        color: #666;
+      }
+
+      .conditional-path {
+        margin-bottom: 1rem;
+      }
+
+      .condition {
+        font-weight: 500;
+        margin-bottom: 0.25rem;
+      }
+
+      .requirements-intro {
+        font-weight: 500;
+        margin-bottom: 0.5rem;
+      }
+
+      .requirements-list {
+        margin: 0 0 1rem 1.25rem;
+      }
+
+      .requirements-list li {
+        margin-bottom: 0.35rem;
+      }
+
+      .requirements-note {
+        font-size: 0.9rem;
+        color: #666;
+      }
+
+      .note {
+        font-size: 0.9rem;
+        color: #666;
+        margin-bottom: 0.5rem;
+      }
+
+      /* Demo controls */
+      .demo-controls {
+        position: fixed;
+        top: 1rem;
+        right: 1rem;
+        font-size: 0.85rem;
+      }
+
+      .demo-controls select {
+        font-family: "Inter", sans-serif;
+        padding: 0.4rem 0.6rem;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        font-size: 0.85rem;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="demo-controls">
+      <select id="bank-select" onchange="renderTemplate(this.value)">
+        <option value="direct_link">BN Bank</option>
+        <option value="form">Flekkefjord Sparebank</option>
+        <option value="contact_advisor">Vekselbanken</option>
+        <option value="bankconnect">Nordea</option>
+        <option value="conditional">SpareBank 1</option>
+      </select>
+    </div>
+
+    <div id="output"></div>
+
+    <script>
+      const configs = {
+        direct_link: {
+          bankName: "BN Bank",
+          supportsInpayments: true,
+          supportsPayments: true,
+          supportsBoth: true,
+          activationMethod: "direct_link",
+          activationUrl: "https://example.com/activate-bn-bank",
+          activationLinkText: "Activate BN Bank Integration",
+          additionalNotes: [
+            "The person signing the agreement must have authorization over the bank accounts to be set up with bank integration.",
+          ],
+        },
+        form: {
+          bankName: "Flekkefjord Sparebank",
+          supportsInpayments: true,
+          supportsPayments: true,
+          supportsBoth: true,
+          activationMethod: "form",
+          activationUrl:
+            "https://flekkefjordsparebank.no/bedrift/dagligbank/regnskapsintegrasjon/",
+          activationLinkText: "Registration form",
+          additionalNotes: [
+            "The person signing the agreement must have authorization over the bank accounts to be set up with bank integration.",
+            "If you do not have an agreement for remittance and OCR, please contact the bank.",
+          ],
+        },
+        contact_advisor: {
+          bankName: "Vekselbanken",
+          supportsInpayments: true,
+          supportsPayments: true,
+          supportsBoth: true,
+          activationMethod: "contact_advisor",
+          activationUrl:
+            "https://www.vekselbanken.no/bedrift/betale/direkte-bankintegrasjon",
+          additionalNotes: [
+            "You will receive confirmation from Aritma when the solution is ready for use.",
+            "If you do not have an agreement for remittance and OCR, please contact the bank.",
+          ],
+        },
+        bankconnect: {
+          bankName: "Nordea",
+          supportsInpayments: true,
+          supportsPayments: true,
+          supportsBoth: true,
+          activationMethod: "bankconnect",
+          supportEmail: "support@aritma.com",
+          requiredInfo: [
+            "Activation code",
+            "Function ID (= User ID/EDI agreement number)",
+            "Bank registration number",
+          ],
+        },
+        conditional: {
+          bankName: "SpareBank 1",
+          supportsInpayments: true,
+          supportsPayments: true,
+          supportsBoth: true,
+          activationMethod: "form",
+          conditionalPaths: [
+            {
+              condition: "For businesses with online banking agreement",
+              url: "https://example.com/with-agreement",
+              linkText: "Bank integration with online banking",
+            },
+            {
+              condition: "For businesses without online banking agreement",
+              url: "https://example.com/without-agreement",
+              linkText: "Bank integration without online banking",
+            },
+          ],
+          additionalNotes: [
+            "The person signing the agreement must have authorization over the bank accounts.",
+          ],
+        },
+      };
+
+      function renderTemplate(configKey) {
+        const config = configs[configKey];
+        document.getElementById("output").innerHTML = generateHTML(config);
+      }
+
+      function generateHTML(config) {
+        const {
+          bankName,
+          supportsInpayments,
+          supportsPayments,
+          supportsBoth,
+          activationMethod,
+          activationUrl,
+          activationLinkText,
+          requiredInfo,
+          additionalNotes,
+          supportEmail = "support@aritma.com",
+          conditionalPaths,
+        } = config;
+
+        let html = `<h1 class="onboarding-title">Enrollment – Bank Integration with ${bankName}</h1>`;
+
+        // Service types
+        const types = [];
+        if (supportsInpayments) types.push("Inpayments");
+        if (supportsPayments) types.push("Payments");
+        if (supportsBoth) types.push("Inpayments and Payments");
+
+        html += `<div class="section">`;
+        html += `<div class="label">Type</div>`;
+        html += `<div class="service-types">${types.join(", ")}</div>`;
+        html += `</div>`;
+
+        // Activation
+        html += `<div class="section">`;
+
+        switch (activationMethod) {
+          case "direct_link":
+            html += `<p>Bank integration enrollment with ${bankName} is done by clicking the following link:</p>`;
+            html += `<p><a href="${activationUrl}">${
+              activationLinkText || "Activate"
+            }</a></p>`;
+            break;
+
+          case "form":
+            if (!conditionalPaths) {
+              html += `<p>Bank integration enrollment with ${bankName} is done by completing the form: <a href="${activationUrl}">${
+                activationLinkText || "Registration form"
+              }</a></p>`;
+            } else {
+              html += `<p>Bank integration enrollment with ${bankName} is done by completing the appropriate form:</p>`;
+            }
+            break;
+
+          case "contact_advisor":
+            html += `<p>Bank integration enrollment with ${bankName} is done by contacting your customer advisor at ${bankName} and requesting to be connected to the ERP solution via Aritma.</p>`;
+            if (activationUrl) {
+              html += `<p>For more information: <a href="${activationUrl}">${activationUrl}</a></p>`;
+            }
+            break;
+
+          case "bankconnect":
+            html += `<p>Bank integration enrollment with ${bankName} is done by contacting your customer advisor at ${bankName} and requesting an activation code for BankConnect/Aritma.</p>`;
+            html += `<p>You should order:</p>`;
+            html += `<ul class="file-types">`;
+            html += `<li>Payments (Pain.001)</li>`;
+            html += `<li>Reconciliations (Camt.54 debit)</li>`;
+            html += `<li>Receipts (Camt.054 credit)</li>`;
+            html += `<li>Reconciliation files (Camt.53)</li>`;
+            html += `</ul>`;
+            html += `<p class="support-note">If the bank has technical questions, they can contact us at <a href="mailto:${supportEmail}">${supportEmail}</a>.</p>`;
+            break;
+        }
+
+        html += `</div>`;
+
+        // Conditional paths
+        if (conditionalPaths && conditionalPaths.length > 0) {
+          html += `<div class="section">`;
+          for (const path of conditionalPaths) {
+            html += `<div class="conditional-path">`;
+            html += `<div class="condition">${path.condition}</div>`;
+            html += `<a href="${path.url}">${path.linkText}</a>`;
+            html += `</div>`;
+          }
+          html += `</div>`;
+        }
+
+        // Required info
+        if (requiredInfo && requiredInfo.length > 0) {
+          html += `<div class="section">`;
+          html += `<p class="requirements-intro">To set up the agreement, we need the following information:</p>`;
+          html += `<ul class="requirements-list">`;
+          for (const info of requiredInfo) {
+            html += `<li>${info}</li>`;
+          }
+          html += `</ul>`;
+          html += `<p class="requirements-note">You can find this information in your BankConnect agreement. The activation code will be sent via SMS or letter.</p>`;
+          html += `</div>`;
+        }
+
+        // Additional notes
+        if (additionalNotes && additionalNotes.length > 0) {
+          html += `<div class="section">`;
+          for (const note of additionalNotes) {
+            html += `<p class="note">${note}</p>`;
+          }
+          html += `</div>`;
+        }
+
+        return html;
+      }
+
+      renderTemplate("direct_link");
+    </script>
+  </body>
+</html>
