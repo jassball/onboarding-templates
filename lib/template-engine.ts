@@ -92,13 +92,12 @@ export interface BankData {
   requiredInfo: string[] | null;
   supportEmail: string | null;
   additionalNotes: string[];
-  // Attachments/media
-  attachments?: Array<{
+  // Attachment (single file)
+  attachment?: {
     name: string;
     url?: string;
-    dataUri?: string; // For embedded images (base64 data URI)
     description?: string;
-  }>;
+  } | null;
   // Footer/extra links
   footerLinks?: Array<{
     linkText: string;

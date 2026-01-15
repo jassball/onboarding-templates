@@ -106,20 +106,16 @@ Skjemaet bestilles via menyvalget "{{activationLinkText}}" og "{{activationUrl}}
 {{/if}}
 {{/if}}
 
-{{#if attachments}}
+{{#if attachment}}
 
 ## Vedlegg
 
-{{#each attachments}}
-{{#if url}}
-
-- [{{name}}]({{url}}){{#if description}} - {{description}}{{/if}}
-  {{else if dataUri}}
-- {{name}}{{#if description}} - {{description}}{{/if}}
-  ![{{name}}]({{dataUri}})
-  {{/if}}
-  {{/each}}
-  {{/if}}
+{{#if attachment.url}}
+[{{attachment.name}}]({{attachment.url}}){{#if attachment.description}} — {{attachment.description}}{{/if}}
+{{else}}
+{{attachment.name}}{{#if attachment.description}} — {{attachment.description}}{{/if}} _(fil utilgjengelig)_
+{{/if}}
+{{/if}}
 
 {{#if additionalNotes}}
 {{#each additionalNotes}}

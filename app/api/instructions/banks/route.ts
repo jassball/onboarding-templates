@@ -26,9 +26,7 @@ const normalizeBankId = (value: string) => {
     .replace(/-+/g, '-');
 
   return normalized || `bank-${Date.now()}`;
-};
-
-const resolveUniqueBankId = async (baseId: string) => {
+};const resolveUniqueBankId = async (baseId: string) => {
   let candidate = baseId;
   let suffix = 1;
 

@@ -123,23 +123,17 @@ The form is available here: [{{#if activationLinkText}}{{activationLinkText}}{{e
 
 > {{disclaimers.custom}} > {{/if}} > {{/if}}
 
-{{!-- ATTACHMENTS --}}
-{{#if attachments}}
+{{!-- ATTACHMENT --}}
+{{#if attachment}}
 
-## Attachments
+## Attachment
 
-{{#each attachments}}
-{{#if url}}
-
-- [{{name}}]({{url}}){{#if description}} — {{description}}{{/if}}
-  {{else if dataUri}}
-- {{name}}{{#if description}} — {{description}}{{/if}}
-  ![{{name}}]({{dataUri}})
-  {{else}}
-- {{name}}{{#if description}} — {{description}}{{/if}} _(file unavailable)_
-  {{/if}}
-  {{/each}}
-  {{/if}}
+{{#if attachment.url}}
+[{{attachment.name}}]({{attachment.url}}){{#if attachment.description}} — {{attachment.description}}{{/if}}
+{{else}}
+{{attachment.name}}{{#if attachment.description}} — {{attachment.description}}{{/if}} _(file unavailable)_
+{{/if}}
+{{/if}}
 
 {{!-- ADDITIONAL NOTES --}}
 {{#if additionalNotes}}
