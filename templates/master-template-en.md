@@ -34,7 +34,7 @@ Bank integration enrollment with {{bankName}} is done by clicking the following 
 {{#if activationUrl}}
 [{{#if activationLinkText}}{{activationLinkText}}{{else}}Click here to activate{{/if}}]({{activationUrl}})
 {{else}}
-_Activation link unavailable — contact support_
+_Activation link unavailable — contact [support@aritma.com](mailto:support@aritma.com)_
 {{/if}}
 {{/if}}
 
@@ -43,9 +43,7 @@ _Activation link unavailable — contact support_
 {{#if hasAttachedForm}}
 Bank integration enrollment with {{bankName}} is done by completing the attached form{{#if formAttachmentName}} ({{formAttachmentName}}){{/if}}.
 
-{{#if submissionEmail}}
-Send the completed and signed form to [{{submissionEmail}}](mailto:{{submissionEmail}}).
-{{/if}}
+Send the completed and signed form to [support@aritma.com](mailto:support@aritma.com).
 {{#if submissionInstructions}}
 
 {{submissionInstructions}}
@@ -58,7 +56,7 @@ Bank integration enrollment with {{bankName}} is done by completing the form:
 {{else if activationUrl}}
 [{{#if activationLinkText}}{{activationLinkText}}{{else}}Open form{{/if}}]({{activationUrl}})
 {{else}}
-_Form link unavailable — contact support_
+_Form link unavailable — contact [support@aritma.com](mailto:support@aritma.com)_
 {{/if}}
 {{/if}}
 {{/if}}
@@ -131,7 +129,7 @@ The form is available here: [{{#if activationLinkText}}{{activationLinkText}}{{e
 {{#if attachment.url}}
 [{{attachment.name}}]({{attachment.url}}){{#if attachment.description}} — {{attachment.description}}{{/if}}
 {{else}}
-{{attachment.name}}{{#if attachment.description}} — {{attachment.description}}{{/if}} _(file unavailable)_
+{{attachment.name}}{{#if attachment.description}} — {{attachment.description}}{{/if}} _(file unavailable — contact [support@aritma.com](mailto:support@aritma.com))_
 {{/if}}
 {{/if}}
 

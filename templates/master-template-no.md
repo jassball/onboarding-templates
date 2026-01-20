@@ -31,16 +31,18 @@ For mer informasjon: [{{typeInfoLinkText}}]({{typeInfoUrl}})
 {{#if (eq activationMethod "direct_link")}}
 Innmelding av bankintegrasjon med {{bankName}} skjer ved å klikke på lenken nedenfor:
 
+{{#if activationUrl}}
 [{{activationLinkText}}]({{activationUrl}})
+{{else}}
+_Aktiveringslenke utilgjengelig — kontakt [support@aritma.com](mailto:support@aritma.com)_
+{{/if}}
 {{/if}}
 
 {{#if (eq activationMethod "form")}}
 {{#if hasAttachedForm}}
 Innmelding av bankintegrasjon med {{bankName}} skjer ved å fylle ut det vedlagte skjemaet{{#if formAttachmentName}} ({{formAttachmentName}}){{/if}}.
 
-{{#if submissionEmail}}
-Send det utfylte og signerte skjemaet til [{{submissionEmail}}](mailto:{{submissionEmail}})
-{{/if}}
+Send det utfylte og signerte skjemaet til [support@aritma.com](mailto:support@aritma.com).
 {{#if submissionInstructions}}
 {{submissionInstructions}}
 {{/if}}
@@ -48,8 +50,10 @@ Send det utfylte og signerte skjemaet til [{{submissionEmail}}](mailto:{{submiss
 Innmelding av bankintegrasjon med {{bankName}} skjer ved å fylle inn riktig skjema:
 
 {{conditionalPathsTable conditionalPaths}}
-{{else}}
+{{else if activationUrl}}
 Innmelding av bankintegrasjon med {{bankName}} skjer ved å fylle ut skjemaet: [{{activationLinkText}}]({{activationUrl}})
+{{else}}
+_Skjemalenke utilgjengelig — kontakt [support@aritma.com](mailto:support@aritma.com)_
 {{/if}}
 {{/if}}
 
@@ -113,7 +117,7 @@ Skjemaet bestilles via menyvalget "{{activationLinkText}}" og "{{activationUrl}}
 {{#if attachment.url}}
 [{{attachment.name}}]({{attachment.url}}){{#if attachment.description}} — {{attachment.description}}{{/if}}
 {{else}}
-{{attachment.name}}{{#if attachment.description}} — {{attachment.description}}{{/if}} _(fil utilgjengelig)_
+{{attachment.name}}{{#if attachment.description}} — {{attachment.description}}{{/if}} _(fil utilgjengelig — kontakt [support@aritma.com](mailto:support@aritma.com))_
 {{/if}}
 {{/if}}
 
